@@ -11,7 +11,6 @@
 	<link rel="stylesheet" href="portstyle.css?v=cursor-1">
 	<link rel="icon" href="logob.png" type="image/x-icon">
 	<script defer src="https://kit.fontawesome.com/cb8f931045.js" crossorigin="anonymous"></script>
-	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 	<meta property="og:image" content="logothumb2.png"/>
 	<meta property="og:description" content="Hello! I'm Nga Pham. Welcome to my PORTFOLIO"/>
 	<meta property="og:image:width" content="1000"/>
@@ -19,8 +18,13 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
     <!-- Bản vá responsive cho trang portfolio (nạp SAU cùng để ghi đè) -->
-    <link rel="stylesheet" href="portfolio-fix.css?v=65">
+    <link rel="stylesheet" href="portfolio-fix.css?v=78">
     <link rel="stylesheet" href="footer-mobile.css?v=2">
+    <link rel="stylesheet" href="portfolio-selection.css?v=27">
+    <link rel="preload" as="script" href="assets/vendor/gsap.min.js">
+    <link rel="preload" as="script" href="assets/vendor/ScrollTrigger.min.js">
+    <link rel="preload" as="script" href="portfolio-selection.js?v=4">
+    <link rel="preload" as="script" href="portfolio-motion.js?v=5">
 </head>
 <body>
 <div class="cursor"></div>
@@ -45,88 +49,32 @@
 	<h1 id="billie-hero-title"><span>Explore</span><span><em>my</em> WORKS</span></h1>
 	<p>A selection of product, web and visual design projects crafted from concept to final experience.</p>
 </section>
-<section id="sec7">
-	<div class="s7-l">
-	<p class="maintitle"> UX/UI DESIGN </p>
-	</div>
-	<div class="s7-r">
+<section id="sec7" class="editorial-works"><div class="editorial-grid"><div class="editorial-heading"><p class="editorial-eyebrow">A SELECTION OF PROJECTS</p><h2><span class="motion-mask"><span>Selected</span></span> <span class="motion-mask"><span><i>works</i><span class="editorial-star">✳</span></span></span></h2><p>Product, web and visual design - built with curiosity and care.</p></div>
+<article class="editorial-project"><a class="editorial-image" href="https://ngajade.github.io/vietnix-erp/" target="_blank" rel="noopener noreferrer" aria-label="View case study - Vietnix ERP"><span class="project-zoom"><img src="assets/portfolio-thumbs/erp.jpg" alt="Vietnix ERP platform overview" loading="lazy" decoding="async"></span><span class="editorial-index">01</span></a><div class="editorial-caption"><div><h3>Vietnix ERP</h3><p><span class="editorial-accent">Product design</span> · Web admin + client portal</p></div></div></article>
+<article class="editorial-project"><a class="editorial-image" href="https://www.figma.com/proto/ZQDNxnefhqQxzQmx9zYJCn/Portfolio?page-id=76%3A24199&amp;node-id=383-47101&amp;viewport=242%2C295%2C0.04&amp;t=HEPCRzzfehuTfHet-8&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener noreferrer" aria-label="View project - Sales Management"><span class="project-zoom"><img src="assets/portfolio-thumbs/wionpos.jpg" alt="Sales Management" loading="lazy" decoding="async"></span><span class="editorial-index">02</span></a><div class="editorial-caption"><div><h3>Sales Management</h3><p><span class="editorial-accent">Product design</span> · Mobile app + web admin</p></div></div></article>
+<article class="editorial-project"><a class="editorial-image" href="https://www.figma.com/proto/ZQDNxnefhqQxzQmx9zYJCn/Portfolio?page-id=0%3A1&amp;node-id=1-1015&amp;viewport=-2300%2C-29%2C0.44&amp;t=i7yxf7zXlTss5dsk-8&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener noreferrer" aria-label="View project - Website Collection"><span class="project-zoom"><img src="assets/portfolio-thumbs/website-collection.jpg" alt="Website Collection" loading="lazy" decoding="async"></span><span class="editorial-index">03</span></a><div class="editorial-caption"><div><h3>Website Collection</h3><p><span class="editorial-accent">Landing page</span> · Responsive</p></div></div></article>
+<article class="editorial-project"><a class="editorial-image" href="https://ngajade.github.io/watcher/" target="_blank" rel="noopener noreferrer" aria-label="View case study - Watcher"><span class="project-zoom"><img src="assets/portfolio-thumbs/watcher.jpg" alt="Watcher web application monitoring case study" loading="lazy" decoding="async"></span><span class="editorial-index">04</span></a><div class="editorial-caption"><div><h3>Watcher</h3><p>UI concept · Web app</p></div></div></article>
+<article class="editorial-project"><a class="editorial-image" href="https://ngajade.github.io/whispzone/" target="_blank" rel="noopener noreferrer" aria-label="View case study - WhispZone"><span class="project-zoom"><img src="assets/portfolio-thumbs/whispzone.jpg" alt="WhispZone emotional social network mobile UI concept" loading="lazy" decoding="async"></span><span class="editorial-index">05</span></a><div class="editorial-caption"><div><h3>WhispZone</h3><p>Freelance · Mobile app · UI concept</p></div></div></article>
+<div class="editorial-heading editorial-slogan" id="more-ideas"><h2><span class="motion-mask"><span>More ideas,</span></span> <span class="motion-mask"><span><i>more stories.</i><span class="editorial-star" aria-hidden="true">✳</span></span></span></h2></div>
+<article class="editorial-project"><a class="editorial-image" href="https://www.behance.net/gallery/141241033/Felice-Wedding-Planner-and-Studio-Website" target="_blank" rel="noopener noreferrer" aria-label="View project - Felice Wedding Studio"><span class="project-zoom"><img src="assets/portfolio-thumbs/felice.jpg" alt="Felice Wedding Studio" loading="lazy" decoding="async"></span><span class="editorial-index">06</span></a><div class="editorial-caption"><div><h3>Felice Wedding Studio</h3><p>Graduation project · <span class="editorial-accent">HTML/CSS</span> · Web design</p></div></div></article>
+<article class="editorial-project editorial-solace">
+  <a class="editorial-image" href="https://www.behance.net/gallery/140724359/Solace-Furniture-Website" target="_blank" rel="noopener noreferrer">
+    <span class="project-zoom"><img src="assets/portfolio-thumbs/solace.jpg" alt="Sol'ace Furniture Store" loading="lazy" decoding="async"></span><span class="editorial-index">07</span>
+  </a>
+  <div class="editorial-caption"><div><h3>Sol'ace Furniture Store</h3><p>Web Design · E-commerce · Figma</p></div></div>
+</article>
+<article class="editorial-project editorial-klaver">
+  <a class="editorial-image" href="https://klaverstudio.github.io/" target="_blank" rel="noopener noreferrer">
+    <span class="project-zoom"><img src="assets/portfolio-thumbs/klaver.jpg" alt="Klaver Studio" loading="lazy" decoding="async"></span><span class="editorial-index">08</span>
+  </a>
+  <div class="editorial-caption"><div><h3>Klaver Studio</h3><p>Web Design · <span class="editorial-accent">HTML/CSS</span></p></div></div>
+</article>
+</div></section>
 
-
-		<!-- <div class="s7-item1"data-aos="fade-up">
-			<div class="s7-col noborder">
-					<p class="maintitle"> Work Experience Projects  </p>
-				</div>
-		</div> -->
-
-
-		<div class="portfolio-case-grid">
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://ngajade.github.io/vietnix-erp/" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>01</span><img src="assets/portfolio-thumbs/erp.jpg" alt="Vietnix ERP platform overview" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Vietnix ERP</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag portfolio-tag-highlight">Product Design</span><span class="portfolio-tag">Web Admin + Client Portal</span></div><span class="portfolio-case-view">View ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://www.figma.com/proto/ZQDNxnefhqQxzQmx9zYJCn/Portfolio?page-id=76%3A24199&amp;node-id=383-47101&amp;viewport=242%2C295%2C0.04&amp;t=HEPCRzzfehuTfHet-8&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>02</span><img src="assets/portfolio-thumbs/wionpos.jpg" alt="Sales Management System" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Sales Management System</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag portfolio-tag-highlight">Product Design</span><span class="portfolio-tag">Mobile App</span><span class="portfolio-tag">Web Admin</span></div><span class="portfolio-case-view">View ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://www.figma.com/proto/ZQDNxnefhqQxzQmx9zYJCn/Portfolio?page-id=0%3A1&amp;node-id=1-1015&amp;viewport=-2300%2C-29%2C0.44&amp;t=i7yxf7zXlTss5dsk-8&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>03</span><img src="assets/portfolio-thumbs/website-collection.jpg" alt="Website Collection" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Website Collection</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag portfolio-tag-highlight">Landing Page</span><span class="portfolio-tag">Web Design</span><span class="portfolio-tag">Responsive</span></div><span class="portfolio-case-view">View ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://ngajade.github.io/watcher/" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>04</span><img src="assets/portfolio-thumbs/watcher.jpg" alt="Watcher web application monitoring case study" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Watcher</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag">UI Concept</span><span class="portfolio-tag">Web App</span></div><span class="portfolio-case-view">View ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://ngajade.github.io/whispzone/" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>05</span><img src="assets/portfolio-thumbs/whispzone.jpg" alt="WhispZone emotional social network mobile UI concept" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>WhispZone</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag">Freelance</span><span class="portfolio-tag">Mobile App</span><span class="portfolio-tag">UI Concept</span></div><span class="portfolio-case-view">View ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://www.behance.net/gallery/141241033/Felice-Wedding-Planner-and-Studio-Website" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>06</span><img src="assets/portfolio-thumbs/felice.jpg" alt="Felice Wedding Studio" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Felice Wedding Studio</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag portfolio-tag-highlight">Graduation Project</span><span class="portfolio-tag">HTML/CSS</span><span class="portfolio-tag">Web Design</span></div><span class="portfolio-case-view">View ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://www.behance.net/gallery/140724359/Solace-Furniture-Website" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>07</span><img src="assets/portfolio-thumbs/solace.jpg" alt="Sol'ace Furniture Store" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Sol'ace Furniture Store</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag">Web Design</span><span class="portfolio-tag">E-commerce</span><span class="portfolio-tag">Figma</span></div><span class="portfolio-case-view">View ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://www.behance.net/gallery/140730267/Speaker-App-Review" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>08</span><img src="assets/portfolio-thumbs/speaker-review.jpg" alt="Speaker Review App" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Speaker Review App</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag">Mobile App</span><span class="portfolio-tag">UX/UI</span><span class="portfolio-tag">Figma</span></div><span class="portfolio-case-view">View ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://klaverstudio.github.io/" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>09</span><img src="assets/portfolio-thumbs/klaver.jpg" alt="Klaver Studio" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Klaver Studio</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag">Web Design</span><span class="portfolio-tag portfolio-tag-highlight">HTML/CSS</span></div><span class="portfolio-case-view">Live Preview ↗</span></div></div>
-				</a>
-			</article>
-			<article class="portfolio-case" data-aos="fade-up">
-				<a href="https://sweetoothshop.github.io/" target="_blank" rel="noopener noreferrer">
-					<div class="portfolio-case-image"><span>10</span><img src="assets/portfolio-thumbs/bakery.jpg" alt="Bakery Shop" loading="lazy" decoding="async"></div>
-					<div class="portfolio-case-info"><h2>Bakery Shop</h2><div class="portfolio-case-top"><div class="portfolio-tags"><span class="portfolio-tag">Web Design</span><span class="portfolio-tag portfolio-tag-highlight">HTML/CSS</span><span class="portfolio-tag">Responsive</span></div><span class="portfolio-case-view">Live Preview ↗</span></div></div>
-				</a>
-			</article>
-		</div>
-
-
-	</div>
-</section>
-
-<section id="graphic-design" class="artwork-reel" data-aos="fade-up" aria-label="Typography, illustration and Photoshop artwork">
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script src="portfolio-selection.js?v=4"></script>
+<section id="graphic-design" class="artwork-reel" aria-label="Typography, illustration and Photoshop artwork">
 			<div class="artwork-reel-heading">
 				<p class="maintitle graphic-design-title"><em>my</em><span>GRAPHIC</span></p>
 				<div class="dec"></div>
@@ -143,38 +91,8 @@
 					<a class="artwork-card lightbox" href="IM_FINAL.jpg"><img src="assets/portfolio-thumbs/graphic-composite.jpg" alt="Photoshop composite artwork" loading="lazy" decoding="async"></a>
 					<a class="artwork-card lightbox" href="Ver2.jpeg"><img src="assets/portfolio-thumbs/graphic-ver2.jpg" alt="Photoshop artwork" loading="lazy" decoding="async"></a>
 					<a class="artwork-card lightbox" href="Redbull.jpg"><img src="assets/portfolio-thumbs/graphic-redbull.jpg" alt="Red Bull Photoshop artwork" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="box.png" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-box.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="typography poster2.jpg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-typography.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="96egg.jpg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-96egg.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="Mockup2.jpg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-mockup.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="PhamThiNgocNga_D2010K1-01.jpg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-illustration.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="ai_Artboard 1.jpg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-artboard.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="bull-01.jpg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-bull.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="IM_FINAL.jpg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-composite.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="Ver2.jpeg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-ver2.jpg" alt="" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox artwork-card-clone" href="Redbull.jpg" tabindex="-1" aria-hidden="true"><img src="assets/portfolio-thumbs/graphic-redbull.jpg" alt="" loading="lazy" decoding="async"></a>
 				</div>
 			</div>
-</section>
-<section id="sec8">
-	<div class="S8-1">
-	 <p class="maintitle collaboration-title" data-aos="fade-down"><span>INTERESTED IN</span><span>WORKING TOGETHER?</span></p>
-		<p class="minititle" data-aos="fade-down"> BOOK ME NOW </P>
-		<div data-aos="fade-down"><img src="51575265309eredurxh8ufofjteiz7uczplslogo8yrdmycbbjhhylitem7uvk7mfq1emk6fwf3g4zoypa7be7lnf8ielbbwagffawwtxkiebty.png" alt="Decorative contact mark" loading="lazy" decoding="async"></div>
-		<a href="contact.html"> <button type="submit" class="submit-btn contenttext jello-horizontal"> CLICK HERE </button></a>
-	</div>
-	<div class="s6-4">
-		<div class="s6-4-1" data-aos="fade-down"data-aos-duration="1000">
-		<p class="minititle"> CURIOUS ABOUT MY PHOTOGRAPHY? </p>
-		<p class="maintitle"> <a href="photography.html">  VISIT HERE </a> </p>
-
-		</div>
-
-		<div class="s6-4-2" data-aos="fade-down" data-aos-duration="1000">
-		<p class="minititle" target="_blank" > LET’S BE FRIENDS! </p>
-		<p class="maintitle"> <a href="https://www.facebook.com/phnga24/"> FOLLOW ME </a> </p>
-		</div>
-	</div>
 </section>
 <section id="footer">
 	<div style="display: flex;justify-content: center;  align-items: center; 	border-top: 1px solid black;border-bottom: 1px solid black;">
@@ -213,7 +131,7 @@
 
 
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="portfolio-motion.js?v=5"></script>
 
 <script src="cursor.js"></script>
 
@@ -262,106 +180,11 @@ function scrollFunction() {
   	document.documentElement.scrollTop = 0;
 }
 </script>
-<script>
-  AOS.init();
-</script>
 
-<script>
-	(function () {
-		var viewport = document.querySelector('.artwork-reel-viewport');
-		var firstClone = document.querySelector('.artwork-card-clone');
-		if (!viewport || !firstClone) return;
-
-		var paused = false;
-		var touching = false;
-		var touchPaused = false;
-		var resumeTimer;
-		var inView = false;
-		var dragging = false;
-		var moved = false;
-		var startX = 0;
-		var startScroll = 0;
-		var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-		function loopPoint() {
-			return firstClone.offsetLeft - viewport.firstElementChild.offsetLeft;
-		}
-		function wrapPosition() {
-			var point = loopPoint();
-			if (point <= 0) return;
-			if (viewport.scrollLeft >= point) viewport.scrollLeft -= point;
-			if (viewport.scrollLeft < 0) viewport.scrollLeft += point;
-		}
-		function drift() {
-			if (!reduceMotion && inView && !document.hidden && !paused && !touchPaused && !dragging && !viewport.contains(document.activeElement)) {
-				viewport.scrollLeft += 0.55;
-				wrapPosition();
-			}
-			window.requestAnimationFrame(drift);
-		}
-
-		viewport.addEventListener('mouseenter', function () { paused = true; });
-		viewport.addEventListener('mouseleave', function () { paused = false; });
-		new IntersectionObserver(function (entries) {
-			inView = entries[0].isIntersecting;
-		}).observe(viewport);
-		function scheduleResume() {
-			clearTimeout(resumeTimer);
-			if (!touching) resumeTimer = setTimeout(function () { touchPaused = false; }, 1200);
-		}
-		viewport.addEventListener('touchstart', function () {
-			touching = true;
-			touchPaused = true;
-			moved = false;
-			clearTimeout(resumeTimer);
-		}, { passive: true });
-		function endTouch() { touching = false; scheduleResume(); }
-		viewport.addEventListener('touchend', endTouch, { passive: true });
-		viewport.addEventListener('touchcancel', endTouch, { passive: true });
-		viewport.addEventListener('scroll', function () {
-			if (touchPaused) scheduleResume();
-		}, { passive: true });
-		viewport.addEventListener('pointerdown', function (event) {
-			if (event.pointerType !== 'mouse') return;
-			dragging = true;
-			moved = false;
-			startX = event.clientX;
-			startScroll = viewport.scrollLeft;
-			viewport.classList.add('is-dragging');
-		});
-		window.addEventListener('pointermove', function (event) {
-			if (!dragging) return;
-			var distance = event.clientX - startX;
-			if (Math.abs(distance) > 4) moved = true;
-			viewport.scrollLeft = startScroll - distance;
-			wrapPosition();
-		});
-		window.addEventListener('pointerup', function () {
-			dragging = false;
-			viewport.classList.remove('is-dragging');
-		});
-		window.addEventListener('pointercancel', function () {
-			dragging = false;
-			viewport.classList.remove('is-dragging');
-		});
-		viewport.addEventListener('dragstart', function (event) { event.preventDefault(); });
-		viewport.querySelectorAll('a').forEach(function (link) {
-			link.addEventListener('click', function (event) {
-				if (moved) {
-					event.preventDefault();
-					moved = false;
-				}
-			});
-		});
-
-		window.requestAnimationFrame(drift);
-	})();
-</script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.js"></script>
-<script>
-		baguetteBox.run('.tz-gallery');
-</script>
+
+<script src="portfolio-graphic.js?v=3"></script>
 
 
 </body>

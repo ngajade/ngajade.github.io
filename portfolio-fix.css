@@ -184,8 +184,8 @@ img {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	height: 680px;
-	min-height: 680px;
+	height: 720px;
+	min-height: 720px;
 	padding: 48px;
 	overflow: hidden;
 	background: #0d0d0c;
@@ -277,8 +277,8 @@ img {
 }
 @media screen and (max-width: 760px) {
 	.billie-hero {
-		height: 420px;
-		min-height: 420px;
+		height: 444px;
+		min-height: 444px;
 		padding: 28px 20px;
 		margin-bottom: 40px;
 	}
@@ -303,6 +303,13 @@ img {
 	height: 70px;
 	background: #0d0d0c;
 }
+
+.motion-mask {
+	display: block;
+	overflow: clip;
+	overflow-clip-margin: .28em;
+}
+.motion-mask > span, .project-zoom { display: block; }
 
 /* Cột nhãn sticky như bố cục Photography */
 #sec7 {
@@ -769,7 +776,6 @@ img {
 #graphic-design.artwork-reel {
 	width: 100%;
 	padding: 112px 0 120px;
-	border-bottom: 1px solid #141310;
 	overflow: hidden;
 }
 #graphic-design .artwork-reel-heading {
@@ -879,6 +885,8 @@ img {
 	white-space: nowrap;
 }
 #graphic-design .artwork-reel-viewport {
+	container-type: inline-size;
+	--reel-gap: clamp(6px, 1.25vw, 18px);
 	width: 100%;
 	overflow-x: auto;
 	scrollbar-width: none;
@@ -891,14 +899,14 @@ img {
 #graphic-design .artwork-reel-track {
 	display: flex;
 	width: max-content;
-	gap: 18px;
-	padding: 0 18px;
+	gap: var(--reel-gap);
+	padding: 0 var(--reel-gap);
 }
 #graphic-design .artwork-card {
 	position: relative;
 	display: block;
 	flex: 0 0 auto;
-	width: clamp(300px, 27vw, 420px);
+	width: calc((100cqw - 6 * var(--reel-gap)) / 5);
 	aspect-ratio: 3 / 4;
 	overflow: hidden;
 	background: #e9e5df;
@@ -911,9 +919,17 @@ img {
 	object-fit: cover;
 	pointer-events: none;
 	-webkit-user-drag: none;
-	transition: transform 1s ease;
+	transition: transform .65s cubic-bezier(.22,1,.36,1);
 }
-#graphic-design .artwork-card:hover img { transform: scale(1.045); }
+#graphic-design .artwork-card:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: -3px;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+	#graphic-design .artwork-reel-viewport:not(.is-dragging) .artwork-card:hover img {
+		transform: scale(1.035);
+	}
+}
 
 @media screen and (max-width: 1024px) {
 	#graphic-design.artwork-reel { padding: 96px 0 104px; }
@@ -921,7 +937,6 @@ img {
 	#graphic-design .gamus-feature { width: calc(100% - 40px); margin-bottom: 44px; }
 	#graphic-design .gamus-feature > a { grid-template-columns: minmax(0, 1.35fr) minmax(240px, .8fr); gap: 28px; }
 	#graphic-design .gamus-feature-image { width: min(100%, 520px); }
-	#graphic-design .artwork-card { width: clamp(240px, 44vw, 340px); }
 }
 @media screen and (max-width: 640px) {
 	#graphic-design.artwork-reel { padding: 84px 0 92px; }
@@ -937,8 +952,6 @@ img {
 	#graphic-design .gamus-feature-image img { aspect-ratio: 4 / 3; }
 	#graphic-design .gamus-feature-info { gap: 16px; }
 	#graphic-design .gamus-feature h2 { font-size: 34px; }
-	#graphic-design .artwork-card { width: 72vw; max-width: 300px; }
-	#graphic-design .artwork-reel-track { gap: 12px; padding: 0 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1439,4 +1452,99 @@ img {
 .cursor,
 .cursor-follower {
 	transition-property: opacity;
+}
+
+/* My Graphic — artwork viewer */
+html:has(.baguetteBox-open) { overflow-y: hidden; }
+.baguetteBox-open .cursor, .baguetteBox-open .cursor-follower { visibility: hidden; }
+#baguetteBox-overlay {
+	--edge: clamp(24px, 3vw, 56px);
+	--rail: clamp(72px, 10vh, 104px);
+	color: #faf7f3;
+	transition: opacity .32s ease;
+}
+#baguetteBox-overlay, #baguetteBox-overlay * { cursor: auto; }
+#baguetteBox-overlay #baguetteBox-slider {
+	top: var(--rail);
+	height: calc(100% - 2 * var(--rail));
+	transition: transform .5s cubic-bezier(.22,1,.36,1);
+}
+#baguetteBox-overlay .full-image img {
+	max-width: calc(100% - 2 * var(--edge) - 128px);
+	box-shadow: none;
+}
+#baguetteBox-overlay .artwork-counter {
+	color: #faf7f3;
+	position: absolute;
+	display: flex;
+	align-items: center;
+	pointer-events: none;
+	top: 0;
+	left: var(--edge);
+	height: var(--rail);
+	font: 500 12px 'Encode Sans', sans-serif;
+	letter-spacing: .12em;
+	white-space: pre;
+	font-variant-numeric: tabular-nums;
+}
+#baguetteBox-overlay .artwork-counter::before {
+	content: '✳︎';
+	color: #f93700;
+	font: 21px Arial, sans-serif;
+	margin-right: 14px;
+}
+#baguetteBox-overlay .baguetteBox-button {
+	display: grid;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	border: 1px solid #faf7f347;
+	border-radius: 50%;
+	background: transparent;
+	color: inherit;
+	cursor: pointer;
+	transition: color .22s, background-color .22s, border-color .22s;
+}
+#baguetteBox-overlay .baguetteBox-button svg { display: none; }
+#baguetteBox-overlay .baguetteBox-button::before,
+#baguetteBox-overlay .baguetteBox-button::after {
+	content: '';
+	grid-area: 1/1;
+	width: 18px;
+	height: 1.5px;
+	background: currentColor;
+}
+#baguetteBox-overlay #previous-button,
+#baguetteBox-overlay #next-button { top: calc(50% - 24px); }
+#baguetteBox-overlay #previous-button { left: var(--edge); transform: rotate(180deg); }
+#baguetteBox-overlay #next-button { right: var(--edge); }
+#baguetteBox-overlay :is(#previous-button,#next-button)::after {
+	width: 9px;
+	height: 9px;
+	border: solid currentColor;
+	border-width: 1.5px 1.5px 0 0;
+	background: none;
+	transform: translateX(3px) rotate(45deg);
+}
+#baguetteBox-overlay #close-button { top: calc(var(--rail) / 2 - 24px); right: var(--edge); }
+#baguetteBox-overlay #close-button::before { transform: rotate(45deg); }
+#baguetteBox-overlay #close-button::after { transform: rotate(-45deg); }
+#baguetteBox-overlay button:disabled { opacity: .32; cursor: default; }
+#baguetteBox-overlay button:focus-visible { outline: 2px solid #f93700; outline-offset: 4px; }
+@media (hover: hover) {
+	#baguetteBox-overlay button:enabled:hover { background: #faf7f3; color: #141310; }
+}
+@media (max-width: 700px) {
+	#baguetteBox-overlay { --edge: 16px; --rail: 88px; }
+	#baguetteBox-overlay .full-image img { max-width: calc(100% - 24px); }
+	#baguetteBox-overlay :is(#previous-button,#next-button).baguetteBox-button {
+		top: auto;
+		bottom: calc(var(--rail) / 2 - 24px);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	#baguetteBox-overlay, #baguetteBox-overlay #baguetteBox-slider, #baguetteBox-overlay button {
+		transition: none;
+		animation: none;
+	}
 }
