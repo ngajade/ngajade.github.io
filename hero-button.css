@@ -1,0 +1,21 @@
+.hero-cta.submit-btn {
+	width: 200px;
+	height: auto;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	transition: background-color .3s, color .3s, transform .3s;
+	padding: 10px 30px;
+	border: 1px solid #999;
+	background: #141310;
+	color: #fff;
+	white-space: nowrap;
+}
+.hero-cta.submit-btn:hover {
+	background: #f8f5f2;
+	color: #141310;
+	transform: translateY(-3px);
+}
+@media (max-width: 640px) {
+  .hero-cta.submit-btn { font-size: 11px; }
+}

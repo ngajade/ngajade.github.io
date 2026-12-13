@@ -1510,24 +1510,10 @@ img { max-width: 100%; }
 	text-transform: uppercase;
 	letter-spacing: .055em;
 }
-.header .hero-cta {
-	width: 200px;
-	height: auto;
-	margin: 0;
-	padding: 10px 30px;
-	border: 1px solid #999;
-	background: #141310;
-	color: #fff;
-	white-space: nowrap;
-}
+.header .hero-cta { margin: 0; }
 .header .hero-cta span {
 	margin-left: 12px;
 	transition: transform .3s ease;
-}
-.header .hero-cta:hover {
-	background: #f8f5f2;
-	color: #141310;
-	transform: translateY(-3px);
 }
 .header .hero-cta:hover span { transform: translate(3px,-3px); }
 .header .hero-experience {
@@ -1591,7 +1577,6 @@ img { max-width: 100%; }
 		font-size: 11px;
 		text-align: center;
 	}
-	.header .hero-cta { font-size: 11px; }
 	.header .hero-experience { margin-top: 48px !important; }
 }
 

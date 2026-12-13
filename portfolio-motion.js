@@ -40,8 +40,6 @@
       y: 32, opacity: 0, duration: .85, stagger: {each: .075, from: 'start'},
       ease: 'power3.out'
     }, reel);
-    reveal(document.querySelectorAll('#footer .ft-col, #footer .ft-b'), '95%',
-      {...rise, stagger: .08}, document.querySelector('#footer'));
   });
   document.fonts.ready.then(() => ScrollTrigger.refresh());
   window.addEventListener('pageshow', e => { if (e.persisted) ScrollTrigger.refresh(); });

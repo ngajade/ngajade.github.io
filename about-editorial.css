@@ -1,0 +1,153 @@
+#sec6 {
+  --space: clamp(72px, 7vw, 112px);
+  --accent: #f93700;
+  color: #282725;
+  font:500 15px/1.7 "Encode Sans", Arial, sans-serif;
+}
+#sec6 :where(.bio-wrap) :is(p, h1, h2, h3, i, span, div, li, ol) { margin: 0; color: inherit; }
+#sec6 .bio-wrap {
+  width: min(1280px, 90%);
+  margin: auto;
+  padding-block: var(--space);
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  align-items: center;
+  gap: clamp(48px, 6vw, 96px);
+}
+#sec6 img { display:block; width:100%; object-fit:cover; aspect-ratio: 1.12; }
+#sec6 .s6-2 .contenttext { font-weight:500; }
+/* Ogg ships only in Roman. Give its strokes a subtle medium weight. */
+#sec6 :is(h1,h2:not(.bio-label),h3,.bio-quote,.bio-motto p) { -webkit-text-stroke:.009em currentColor; }
+#sec6 :is(h1,h2,.bio-motto p) { font:500 clamp(50px,5.6vw,84px)/1 Ogg,serif; letter-spacing:-.045em; }
+#sec6 h1.about-hero-title { font-size:min(6vw,86px); line-height:.9; margin:30px 0 36px; }
+#sec6 .s6-2-1 { container-type:inline-size; }
+#sec6 h2.bio-name { color:#ede7dd; font-size:min(16cqi,68px); line-height:.9; margin:0 0 .5em; }
+#sec6 .bio-name i { color:inherit; }
+#sec6 :is(h1,.bio-name) span { font:500 .21em Arial,sans-serif; color:var(--accent); vertical-align:top; margin-left:.7em; }
+#sec6 .bio-wrap .bio-label { font:500 11px/1.5 "Encode Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; }
+#sec6 .about-hero-description { max-width:65ch; }
+#sec6 .bio-mark { display:flex; align-items:center; gap:24px; align-self:start; margin-top:15px; }
+.bio-mark::before,.bio-mark::after { content:""; background:currentColor; }
+.bio-mark::before { flex:1; height:1px; }
+.bio-mark::after { width:8px; height:8px; transform:rotate(45deg); }
+#sec6 .bio-quote { font:500 clamp(23px,2.2vw,34px)/1.32 Ogg,serif; }
+#sec6 .s6-2-2.bio-visible { animation-delay: .3s; }
+#sec6 h3 { font:500 clamp(23px,2vw,30px)/1.16 Ogg,serif; margin-bottom:6px; }
+#sec6 .bio-motto { text-align:center; border-top:1px solid #28272544; }
+#sec6 .bio-motto > .bio-wrap { display:block; max-width:none; padding-block:calc(var(--space) * 1.25); }
+#sec6 .bio-motto .bio-label { font-size:clamp(12px,1vw,14px); }
+#sec6 .bio-motto p {
+  margin-top:clamp(22px,2.4vw,38px);
+  font-size:min(6.5vw,88px);
+  line-height:1.08;
+}
+#sec6 .bio-motto p span { display:block; text-wrap:balance; }
+@media (max-width:900px) {
+  #sec6 .bio-motto p { font-size:min(7.7vw, calc(8.6vw - 3.44px)); }
+}
+@media (prefers-reduced-motion:no-preference) {
+  #sec6 .bio-motto .bio-visible { animation:none; }
+  .bio-motto .bio-visible h2 { animation:aboutHeroFadeUp .6s ease-out both; }
+  .bio-motto .bio-visible span {
+    animation:motto-rise .95s cubic-bezier(.22,1,.36,1) .12s both;
+  }
+  .bio-motto .bio-visible span:nth-child(2) { animation-delay:.32s; }
+  .bio-motto .bio-visible span:nth-child(3) { animation-delay:.52s; }
+  .bio-motto .bio-visible .motto-accent { animation-name:motto-rise,motto-accent; animation-delay:.52s,.85s; }
+}
+@keyframes motto-rise {
+  from { opacity:0; transform:translateY(.55em); }
+  to { opacity:1; transform:translateY(0); }
+}
+@keyframes motto-accent { from { color:#282725; } to { color:var(--accent); } }
+#sec6 .bio-motto .motto-accent { color:var(--accent); font-weight:400; -webkit-text-stroke-width:.004em; }
+@media (max-width:900px) {
+  #sec6 .bio-wrap { grid-template-columns:1fr; gap:36px; max-width:620px; }
+  #sec6 h1.about-hero-title { font-size:min(10vw,76px); }
+  #sec6 .bio-intro { text-align:center; }
+  #sec6 img { max-width:460px; margin:auto; }
+  #sec6 .about-hero-description { margin:auto; }
+  #sec6 .bio-mark { margin:auto; }
+  .bio-mark::before { display:none; }
+}
+@media (max-width:600px) {
+  #sec6 { --space:56px; font-size:14px; }
+  #sec6 .bio-wrap { width:calc(100% - 40px); gap:28px; }
+  #sec6 h1.about-hero-title { margin:22px 0 26px; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .bio-visible { animation:aboutHeroFadeUp .75s ease-out both; }
+}
+
+.about-page .bio-top { display:none; }
+@media (max-width:700px) {
+  .about-page #btntop { display:none !important; }
+  .about-page .bio-top { display:inline-block; }
+}
+
+#sec6 .bio-path {
+  --accent:#df481c;
+  grid-template-columns:100%;
+  gap:clamp(44px,7vw,100px);
+  max-width:1280px;
+}
+#sec6 .bio-path h2 { text-align:center; font-size:clamp(44px,5.5vw,78px); }
+#sec6 .bio-path ol {
+  --direction:to right;
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:40px 2%;
+  list-style:none;
+  padding:0;
+}
+#sec6 .bio-path ol::before,
+#sec6 .bio-path li:nth-child(3)::after {
+  position:absolute;
+  inset:0 0 auto;
+  height:1px;
+  background:linear-gradient(var(--direction),transparent 35%,var(--accent) 50%,transparent 55%) 100% 0 / 300% 100% no-repeat #c6bdb3;
+}
+#sec6 .bio-path ol::before { content:""; }
+#sec6 .bio-path li {
+  position:relative;
+  padding-top:clamp(24px,2.5vw,36px);
+  font-size:14px;
+  text-wrap:pretty;
+}
+#sec6 .bio-path li::before {
+  content:"";
+  position:absolute;
+  z-index:1;
+  top:-4px;
+  left:0;
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--accent);
+}
+#sec6 .bio-path h3 { margin:14px 0 10px; }
+#sec6 .bio-path li span { font-size:13px; font-weight:500; color:#f93700; }
+#sec6 .bio-path time { color:inherit; font:inherit; }
+@media (601px <= width <= 1024px) {
+  #sec6 .bio-path ol { grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:6%; }
+  #sec6 .bio-path li:nth-child(3)::after { content:""; width:calc(100% / .47); }
+}
+@media (max-width:600px) {
+  #sec6 .bio-path ol { --direction:to bottom; grid-template-columns:1fr; gap:30px; }
+  #sec6 .bio-path ol::before { inset:11px auto 0 4px; width:1px; height:auto; background-size:100% 300%; }
+  #sec6 .bio-path li { padding:0 0 0 26px; }
+  #sec6 .bio-path li::before { top:7px; }
+  #sec6 .bio-path h3 { margin:8px 0 4px; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  #sec6 .bio-path ol.bio-visible { animation:none; }
+  #sec6 .bio-path ol::before, #sec6 .bio-path li:nth-child(3)::after {
+    animation:path-flow 4s linear infinite;
+  }
+  #sec6 .bio-path ol.bio-visible li > * { animation:aboutHeroFadeUp .75s ease-out both; }
+}
+@keyframes path-flow {
+  from { background-position:100% 100%; }
+  to { background-position:0 0; }
+}
