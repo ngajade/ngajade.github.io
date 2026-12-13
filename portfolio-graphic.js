@@ -31,7 +31,7 @@
       else sync();
     }
   });
-  const copies = originals.map(link => {
+  function appendCopy(link) {
     const copy = link.cloneNode(true);
     copy.removeAttribute('style');
     copy.tabIndex = -1;
@@ -43,7 +43,8 @@
     });
     track.append(copy);
     return copy;
-  });
+  }
+  const copies = originals.map(appendCopy);
 
   // Animate subpixels on the track. Hand the position back to native scrolling
   // before mouse, touch or keyboard interaction.
@@ -73,6 +74,11 @@
   function measure() {
     speed = reel.clientWidth <= 640 ? 18 : 32;
     const next = copies[0].getBoundingClientRect().left - originals[0].getBoundingClientRect().left;
+    // Keep a full viewport of artwork beyond the wrap point on wide screens.
+    if (next) {
+      const needed = Math.ceil((reel.clientWidth + 16) * originals.length / next);
+      while (copies.length < needed) copies.push(appendCopy(originals[copies.length % originals.length]));
+    }
     if (period && next) {
       if (frame) offset *= next / period;
       else reel.scrollLeft *= next / period;
@@ -80,7 +86,9 @@
     period = next;
     sync();
   }
-  new ResizeObserver(measure).observe(track);
+  const resize = new ResizeObserver(measure);
+  resize.observe(track);
+  resize.observe(reel);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
     sync();

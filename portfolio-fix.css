@@ -184,8 +184,9 @@ img {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	height: 720px;
-	min-height: 720px;
+	box-sizing: border-box;
+	height: calc(100vh - 70px);
+	height: calc(100dvh - 70px);
 	padding: 48px;
 	overflow: hidden;
 	background: #0d0d0c;
@@ -235,7 +236,7 @@ img {
 .billie-hero p {
 	position: absolute;
 	left: 50%;
-	bottom: 46px;
+	bottom: 96px;
 	width: min(520px, calc(100% - 48px));
 	margin: 0;
 	font-family: 'Encode Sans', sans-serif;
@@ -277,8 +278,6 @@ img {
 }
 @media screen and (max-width: 760px) {
 	.billie-hero {
-		height: 444px;
-		min-height: 444px;
 		padding: 28px 20px;
 		margin-bottom: 40px;
 	}
@@ -287,7 +286,7 @@ img {
 		font-size: clamp(54px, 14vw, 86px);
 		white-space: normal;
 	}
-	.billie-hero p { bottom: 32px; font-size: 10px; }
+	.billie-hero p { bottom: 88px; font-size: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
 	.billie-hero h1,
@@ -296,6 +295,33 @@ img {
 }
 
 /* Navigation đồng màu tuyệt đối với Hero */
+@media (max-width: 760px) and (orientation: portrait) {
+	.billie-hero h1 { top: -5dvh; }
+	.billie-hero p { bottom: clamp(92px, 22dvh, 260px); }
+}
+.hero-scroll {
+	position: absolute;
+	bottom: 32px;
+	left: 50%;
+	transform: translateX(-50%);
+	display: grid;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	color: white;
+	z-index: 3;
+}
+.hero-scroll path { stroke: #fff; }
+.hero-scroll:is(:hover, :focus-visible) path { stroke: #f93700; }
+@media (prefers-reduced-motion: no-preference) {
+	.hero-scroll svg { animation: scrollHint 1.8s ease-in-out infinite; }
+}
+@keyframes scrollHint { 50% { transform: translateY(6px); } }
+@media (max-height: 620px) and (orientation: landscape) {
+	.billie-hero h1 { font-size: min(14vw, 18dvh); top: -42px; }
+	.billie-hero p { bottom: 59px; font-size: 10px; }
+	.hero-scroll { bottom: 12px; }
+}
 .portfolio-nav-shell {
 	display: flex;
 	align-items: center;
@@ -885,9 +911,8 @@ img {
 	white-space: nowrap;
 }
 #graphic-design .artwork-reel-viewport {
-	container-type: inline-size;
-	--reel-gap: clamp(6px, 1.25vw, 18px);
 	width: 100%;
+	--reel-gap: clamp(12px, 1.05vw, 16px);
 	overflow-x: auto;
 	scrollbar-width: none;
 	-webkit-overflow-scrolling: touch;
@@ -900,13 +925,14 @@ img {
 	display: flex;
 	width: max-content;
 	gap: var(--reel-gap);
-	padding: 0 var(--reel-gap);
+	padding: 0;
 }
 #graphic-design .artwork-card {
 	position: relative;
 	display: block;
 	flex: 0 0 auto;
-	width: calc((100cqw - 6 * var(--reel-gap)) / 5);
+	width: clamp(216px, 24vw, 304px);
+	max-width: max(168px, 48vw);
 	aspect-ratio: 3 / 4;
 	overflow: hidden;
 	background: #e9e5df;
@@ -1547,4 +1573,8 @@ html:has(.baguetteBox-open) { overflow-y: hidden; }
 		transition: none;
 		animation: none;
 	}
+}
+
+@media (1024px < width < 1150px) {
+	#footer .ft-t .bigtitle { font-size: min(100px, 8.8vw); letter-spacing: .09em; }
 }

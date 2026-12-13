@@ -18,18 +18,18 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
     <!-- Bản vá responsive cho trang portfolio (nạp SAU cùng để ghi đè) -->
-    <link rel="stylesheet" href="portfolio-fix.css?v=78">
+    <link rel="stylesheet" href="portfolio-fix.css?v=83">
     <link rel="stylesheet" href="footer-mobile.css?v=2">
-    <link rel="stylesheet" href="portfolio-selection.css?v=27">
+    <link rel="stylesheet" href="portfolio-selection.css?v=35">
     <link rel="preload" as="script" href="assets/vendor/gsap.min.js">
     <link rel="preload" as="script" href="assets/vendor/ScrollTrigger.min.js">
     <link rel="preload" as="script" href="portfolio-selection.js?v=4">
-    <link rel="preload" as="script" href="portfolio-motion.js?v=5">
+    <link rel="preload" as="script" href="portfolio-motion.js?v=7">
 </head>
 <body>
 <div class="cursor"></div>
 <div class="cursor-follower"></div>
-<button id="btntop" onClick="topFunction()" > <i class="fas fa-angle-up"></i> </button>
+<button id="btntop" style="display:none" aria-label="Back to top" onClick="topFunction()" > <i class="fas fa-angle-up"></i> </button>
 <div class="portfolio-nav-shell">
 	<div class="navbar black over">
       <p class="logo" style="font-weight: 400;"> <a href="index.html"> JadeNga </a> </p>
@@ -48,14 +48,17 @@
 <section class="billie-hero" aria-labelledby="billie-hero-title">
 	<h1 id="billie-hero-title"><span>Explore</span><span><em>my</em> WORKS</span></h1>
 	<p>A selection of product, web and visual design projects crafted from concept to final experience.</p>
+	<a class="hero-scroll" href="#sec7" aria-label="Scroll to selected works">
+		<svg width="24" height="32" viewBox="0 0 24 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2v27m-8-8 8 8 8-8"/></svg>
+	</a>
 </section>
-<section id="sec7" class="editorial-works"><div class="editorial-grid"><div class="editorial-heading"><p class="editorial-eyebrow">A SELECTION OF PROJECTS</p><h2><span class="motion-mask"><span>Selected</span></span> <span class="motion-mask"><span><i>works</i><span class="editorial-star">✳</span></span></span></h2><p>Product, web and visual design - built with curiosity and care.</p></div>
+<section id="sec7" class="editorial-works"><div class="editorial-grid"><div class="editorial-heading"><p class="editorial-eyebrow">PROFESSIONAL EXPERIENCE</p><h2><span class="motion-mask"><span>Selected</span></span> <span class="motion-mask"><span><i>works</i><span class="editorial-star">✳</span></span></span></h2><p>A collection of real-world projects spanning web apps, mobile apps, landing pages, and design systems</p></div>
 <article class="editorial-project"><a class="editorial-image" href="https://ngajade.github.io/vietnix-erp/" target="_blank" rel="noopener noreferrer" aria-label="View case study - Vietnix ERP"><span class="project-zoom"><img src="assets/portfolio-thumbs/erp.jpg" alt="Vietnix ERP platform overview" loading="lazy" decoding="async"></span><span class="editorial-index">01</span></a><div class="editorial-caption"><div><h3>Vietnix ERP</h3><p><span class="editorial-accent">Product design</span> · Web admin + client portal</p></div></div></article>
 <article class="editorial-project"><a class="editorial-image" href="https://www.figma.com/proto/ZQDNxnefhqQxzQmx9zYJCn/Portfolio?page-id=76%3A24199&amp;node-id=383-47101&amp;viewport=242%2C295%2C0.04&amp;t=HEPCRzzfehuTfHet-8&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener noreferrer" aria-label="View project - Sales Management"><span class="project-zoom"><img src="assets/portfolio-thumbs/wionpos.jpg" alt="Sales Management" loading="lazy" decoding="async"></span><span class="editorial-index">02</span></a><div class="editorial-caption"><div><h3>Sales Management</h3><p><span class="editorial-accent">Product design</span> · Mobile app + web admin</p></div></div></article>
 <article class="editorial-project"><a class="editorial-image" href="https://www.figma.com/proto/ZQDNxnefhqQxzQmx9zYJCn/Portfolio?page-id=0%3A1&amp;node-id=1-1015&amp;viewport=-2300%2C-29%2C0.44&amp;t=i7yxf7zXlTss5dsk-8&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener noreferrer" aria-label="View project - Website Collection"><span class="project-zoom"><img src="assets/portfolio-thumbs/website-collection.jpg" alt="Website Collection" loading="lazy" decoding="async"></span><span class="editorial-index">03</span></a><div class="editorial-caption"><div><h3>Website Collection</h3><p><span class="editorial-accent">Landing page</span> · Responsive</p></div></div></article>
-<article class="editorial-project"><a class="editorial-image" href="https://ngajade.github.io/watcher/" target="_blank" rel="noopener noreferrer" aria-label="View case study - Watcher"><span class="project-zoom"><img src="assets/portfolio-thumbs/watcher.jpg" alt="Watcher web application monitoring case study" loading="lazy" decoding="async"></span><span class="editorial-index">04</span></a><div class="editorial-caption"><div><h3>Watcher</h3><p>UI concept · Web app</p></div></div></article>
-<article class="editorial-project"><a class="editorial-image" href="https://ngajade.github.io/whispzone/" target="_blank" rel="noopener noreferrer" aria-label="View case study - WhispZone"><span class="project-zoom"><img src="assets/portfolio-thumbs/whispzone.jpg" alt="WhispZone emotional social network mobile UI concept" loading="lazy" decoding="async"></span><span class="editorial-index">05</span></a><div class="editorial-caption"><div><h3>WhispZone</h3><p>Freelance · Mobile app · UI concept</p></div></div></article>
-<div class="editorial-heading editorial-slogan" id="more-ideas"><h2><span class="motion-mask"><span>More ideas,</span></span> <span class="motion-mask"><span><i>more stories.</i><span class="editorial-star" aria-hidden="true">✳</span></span></span></h2></div>
+<article class="editorial-project"><a class="editorial-image" href="https://ngajade.github.io/whispzone/" target="_blank" rel="noopener noreferrer" aria-label="View case study - WhispZone"><span class="project-zoom"><img src="assets/portfolio-thumbs/whispzone.jpg" alt="WhispZone emotional social network mobile UI concept" loading="lazy" decoding="async"></span><span class="editorial-index">04</span></a><div class="editorial-caption"><div><h3>WhispZone</h3><p>Freelance · Mobile app · UI concept</p></div></div></article>
+<article class="editorial-project"><a class="editorial-image" href="https://ngajade.github.io/watcher/" target="_blank" rel="noopener noreferrer" aria-label="View case study - Watcher"><span class="project-zoom"><img src="assets/portfolio-thumbs/watcher.jpg" alt="Watcher web application monitoring case study" loading="lazy" decoding="async"></span><span class="editorial-index">05</span></a><div class="editorial-caption"><div><h3>Watcher</h3><p>UI concept · Web app</p></div></div></article>
+<div class="editorial-heading editorial-slogan" id="more-ideas"><p class="editorial-eyebrow">ACADEMIC PROJECTS</p><h2><span class="motion-mask"><span>Where it</span></span> <span class="motion-mask"><span><i>all began.</i><span class="editorial-star" aria-hidden="true">✳</span></span></span></h2></div>
 <article class="editorial-project"><a class="editorial-image" href="https://www.behance.net/gallery/141241033/Felice-Wedding-Planner-and-Studio-Website" target="_blank" rel="noopener noreferrer" aria-label="View project - Felice Wedding Studio"><span class="project-zoom"><img src="assets/portfolio-thumbs/felice.jpg" alt="Felice Wedding Studio" loading="lazy" decoding="async"></span><span class="editorial-index">06</span></a><div class="editorial-caption"><div><h3>Felice Wedding Studio</h3><p>Graduation project · <span class="editorial-accent">HTML/CSS</span> · Web design</p></div></div></article>
 <article class="editorial-project editorial-solace">
   <a class="editorial-image" href="https://www.behance.net/gallery/140724359/Solace-Furniture-Website" target="_blank" rel="noopener noreferrer">
@@ -131,7 +134,7 @@
 
 
 
-<script src="portfolio-motion.js?v=5"></script>
+<script src="portfolio-motion.js?v=7"></script>
 
 <script src="cursor.js"></script>
 
@@ -166,16 +169,16 @@
 </script>
 
 <script>
-var mybutton = document.getElementById("btntop");
-window.onscroll = function() {scrollFunction()};
-function scrollFunction() {
-  if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 500) {
-    mybutton.style.display = "block";
-  } else {
-    mybutton.style.display = "none";
-  }
+const topButton = document.getElementById("btntop");
+const hero = document.querySelector(".billie-hero");
+function updateTopButton() {
+  topButton.style.display = hero.getBoundingClientRect().bottom <= 0 ? "block" : "none";
 }
-	function topFunction() {
+window.addEventListener("scroll", updateTopButton, {passive: true});
+window.addEventListener("resize", updateTopButton);
+window.addEventListener("pageshow", updateTopButton);
+updateTopButton();
+function topFunction() {
   	document.body.scrollTop = 0;
   	document.documentElement.scrollTop = 0;
 }
@@ -184,7 +187,7 @@ function scrollFunction() {
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.js"></script>
 
-<script src="portfolio-graphic.js?v=3"></script>
+<script src="portfolio-graphic.js?v=4"></script>
 
 
 </body>

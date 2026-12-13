@@ -92,15 +92,19 @@ img { max-width: 100%; }
 		margin: 0 auto 28px !important;
 		display: block;
 	}
-	#sec6 .s6-1-1 .titt { margin-top: 0 !important; }
+	#sec6 .s6-1-1 .titt { margin: 0 auto !important; padding: 0; max-width: 640px; }
 	#sec6 .s6-1-1 .maintitle { font-size: 56px !important; line-height: 1.1 !important; }
 	#sec6 .s6-1-2 {
 		flex-direction: column;
-		margin-top: 40px !important;
-		gap: 16px;
+		align-items: center;
+		max-width: 640px;
+		margin-top: 40px;
+		gap: 28px;
+		text-align: center;
 	}
-	#sec6 .s6-1-2 p { width: 100% !important; font-size: 20px !important; }
-	#sec6 .s6-1-2 hr { width: 60px !important; }
+	#sec6 .s6-1-2 hr { display: none; }
+	#sec6 .s6-1-2 .dec { width: 10px; height: 10px; margin: 0; }
+	#sec6 .s6-1-2 p { width: 100%; max-width: 640px; font-size: 20px; margin: 0; }
 
 	/* s6-2: 2 cột (text đen | ảnh) -> xếp dọc */
 	#sec6 .s6-2 {
@@ -411,23 +415,28 @@ img { max-width: 100%; }
 	#sec6 .about-hero-description { animation: none !important; opacity: 1; translate: none; transform: none; filter: none; clip-path: none; }
 }
 
-/* About statement ornament: a centered vertical line ending at the diamond on mobile. */
-@media screen and (max-width: 640px) {
-	#sec6 .s6-1-2 {
-		align-items: center;
-		gap: 0;
-		margin-top: 46px !important;
+#sec6 .s6-1-2 .dec { transform: rotate(45deg); }
+
+/* Align the portrait and statement ornament to the same column. */
+@media (min-width: 1025px) {
+	#sec6 .s6-1 { padding: 100px 30px; }
+	#sec6 .s6-1-1, #sec6 .s6-1-2 {
+		display: grid;
+		width: 100%;
+		max-width: 1280px;
+		grid-template-columns: 30.75% minmax(0, 1fr);
+		column-gap: clamp(56px, 7vw, 100px);
 	}
-	#sec6 .s6-1-2 hr {
-		display: none;
-	}
-	#sec6 .s6-1-2 .dec {
-		width: 10px;
-		height: 10px;
-		margin: 0 0 40px !important;
-	}
-	#sec6 .s6-1-2 p {
-		margin: 0 !important;
-		text-align: center;
-	}
+	#sec6 .s6-1-1 img { width: 100%; height: auto; aspect-ratio: 393 / 380; margin: 0; }
+	#sec6 .s6-1-1 .titt { margin: 0; padding: 0; }
+	#sec6 .about-hero-description { max-width: 680px; }
+	#sec6 .s6-1-1 .maintitle { font-size: min(7.4vw, 100px); line-height: 1.1; }
+	#sec6 .s6-1-2 { margin-top: clamp(80px, 7vw, 96px); }
+	#sec6 .s6-1-2 hr, #sec6 .s6-1-2 .dec { grid-area: 1 / 1; align-self: start; }
+	#sec6 .s6-1-2 hr { width: calc(100% - 36px); margin: 20px 0 0; }
+	#sec6 .s6-1-2 .dec { justify-self: end; margin: 16px 2px 0 0; }
+	#sec6 .s6-1-2 p { grid-column: 2; width: auto; margin: 0; }
+}
+@media (900px < width < 1150px) {
+	.about-page #footer .ft-t .bigtitle { font-size: 8.6vw; letter-spacing: .08em; }
 }
