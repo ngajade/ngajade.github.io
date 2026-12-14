@@ -10,10 +10,11 @@
 	<meta property="og:image:width" content="1200"/>
 	<meta property="og:image:height" content="300"/>
     <link rel="stylesheet" href="pages-fix.css?v=5">
-    <link rel="stylesheet" href="jade-footer.css?v=5">
+    <link rel="stylesheet" href="jade-footer.css?v=8">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@400;500&amp;display=swap">
-  <link rel="stylesheet" href="contact-editorial.css?v=15">
   <link rel="stylesheet" href="hero-button.css">
+  <link rel="stylesheet" href="contact-editorial.css?v=32">
+  <script defer src="contact-popup.js?v=8"></script>
 </head>
 <body>
  <div class="cursor"></div>
@@ -30,65 +31,33 @@
         <li><a href="aboutme.html">About me</a></li>
         <li><a href="portfolio.html">Design</a></li>
         <li><a href="photography.html">Photography</a></li>
-        <li><a href="contact.html" class="color">Contact</a></li>
       </ul>
   </div>
 </div>
-<main class="inquiry" aria-labelledby="contact-title">
-  <div class="inquiry-intro">
-    <h1 id="contact-title"><span>Let's get</span> <span><i>in touch.</i><b aria-hidden="true">✳</b></span></h1>
-    <p>Have a project in mind or just want to say hello?<br>I'd love to hear from you.</p>
-  </div>
-  <section class="contact-details">
-    <h2>Find me here</h2>
-    <address>
-      <a href="mailto:phnga2405@gmail.com">phnga2405@gmail.com</a>
-      <p>Ho Chi Minh City, Vietnam</p>
-    </address>
-  </section>
-  <form class="input-login" aria-labelledby="message-title" action="mailto:phnga2405@gmail.com" method="post" enctype="text/plain">
-    <h2 id="message-title">Drop me a line</h2>
-    <div class="inquiry-fields">
-      <div class="inquiry-row">
-        <div class="input-data">
-          <input id="contact-name" name="name" type="text" autocomplete="name" class="input-field" placeholder=" " required>
-          <div class="underline"></div>
-          <label for="contact-name" class="contenttext">Name</label>
-        </div>
-        <div class="input-data">
-          <input id="contact-email" name="email" type="email" autocomplete="email" class="input-field" placeholder=" " required>
-          <div class="underline"></div>
-          <label for="contact-email" class="contenttext">Email</label>
-        </div>
-      </div>
-      <label for="contact-message" class="contenttext">YOUR MESSAGE:</label>
-      <div class="mess">
-        <textarea id="contact-message" name="message" class="textarea" required></textarea>
-        <div class="border"></div>
-      </div>
-      <button type="submit" class="hero-cta submit-btn contenttext"> SEND </button>
-    </div>
-  </form>
+<main class="contact-page-intro" data-contact-page>
+  <h1>Let's get <i>in touch.</i></h1>
+  <p>Have a project in mind or just want to say hello?</p>
+  <button class="contact-popup-button" type="button" data-contact-open hidden>Open contact form</button>
+  <a href="mailto:phnga2405@gmail.com">phnga2405@gmail.com</a>
 </main>
 
 <footer id="footer" class="jade-footer">
   <div class="jf-inner">
     <p class="jf-label">Have a project in mind?</p>
     <div class="jf-cta">
-      <h2><span>Let's work</span> <span><i>together.</i><b aria-hidden="true">✳</b></span></h2>
+      <h2><a href="contact.html" aria-haspopup="dialog"><span>Let's work</span> <span><i>together.</i><b aria-hidden="true">✳</b></span></a></h2>
     </div>
     <nav aria-label="Footer">
         <a href="index.html">Home</a>
         <a href="aboutme.html">About me</a>
         <a href="portfolio.html">Design</a>
         <a href="photography.html">Photography</a>
-        <a href="contact.html" aria-current="page">Contact</a>
       </nav>
-    <a class="jf-email" href="mailto:phnga2405@gmail.com">phnga2405@gmail.com</a>
+    <a class="jf-email" href="contact.html" aria-haspopup="dialog">phnga2405@gmail.com</a>
     <div class="jf-base"><span>© 2026 Nga Pham</span><span>Designed by Nga Pham</span></div>
   </div>
 </footer>
-<script defer src="jade-footer.js"></script>
+<script defer src="jade-footer.js?v=2"></script>
 
 
 
@@ -109,22 +78,6 @@ function scrollFunction() {
 }
 </script>
 
-<script>
-  document.querySelector('.inquiry form').addEventListener('submit', function (event) {
-    event.preventDefault();
-    const data = new FormData(this);
-    const name = data.get('name').trim();
-    const subject = 'Portfolio inquiry - ' + name;
-    const body = [
-      'Name: ' + name,
-      'Email: ' + data.get('email').trim(),
-      '',
-      data.get('message').trim()
-    ].join('\n').replace(/\r?\n/g, '\r\n');
-    window.location.href = this.action + '?subject=' + encodeURIComponent(subject)
-      + '&body=' + encodeURIComponent(body);
-  });
-</script>
 <script src="cursor.js"></script>
 <script>
 	(function () {

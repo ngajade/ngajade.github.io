@@ -18,13 +18,15 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.css">
     <!-- Bản vá responsive cho trang portfolio (nạp SAU cùng để ghi đè) -->
-    <link rel="stylesheet" href="portfolio-fix.css?v=83">
-    <link rel="stylesheet" href="jade-footer.css?v=5">
-    <link rel="stylesheet" href="portfolio-selection.css?v=35">
+    <link rel="stylesheet" href="portfolio-fix.css?v=95">
+    <link rel="stylesheet" href="jade-footer.css?v=8">
+    <link rel="stylesheet" href="portfolio-selection.css?v=42">
     <link rel="preload" as="script" href="assets/vendor/gsap.min.js">
     <link rel="preload" as="script" href="assets/vendor/ScrollTrigger.min.js">
     <link rel="preload" as="script" href="portfolio-selection.js?v=4">
     <link rel="preload" as="script" href="portfolio-motion.js?v=8">
+  <link rel="stylesheet" href="contact-editorial.css?v=32">
+  <script defer src="contact-popup.js?v=8"></script>
 </head>
 <body>
 <div class="cursor"></div>
@@ -41,7 +43,6 @@
           <li><a href="aboutme.html">About me</a></li>
           <li><a href="portfolio.html" class="color" style="color:#f93700 !important">Design</a></li>
           <li><a href="photography.html">Photography</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
   </div>
 </div>
@@ -77,23 +78,22 @@
     <script src="assets/vendor/gsap.min.js"></script>
     <script src="assets/vendor/ScrollTrigger.min.js"></script>
     <script src="portfolio-selection.js?v=4"></script>
-<section id="graphic-design" class="artwork-reel" aria-label="Typography, illustration and Photoshop artwork">
+<section id="graphic-design" class="artwork-reel" aria-labelledby="graphic-title">
 			<div class="artwork-reel-heading">
-				<p class="maintitle graphic-design-title"><em>my</em><span>GRAPHIC</span></p>
-				<div class="dec"></div>
+				<h2 class="graphic-design-title" id="graphic-title">My<br><i>graphic</i><span class="editorial-star" aria-hidden="true">✳</span></h2>
+				<p class="editorial-eyebrow">Photoshop &amp; Illustration</p>
 			</div>
 			<div class="artwork-reel-viewport tz-gallery">
 				<div class="artwork-reel-track">
-					<a class="artwork-card lightbox" href="box.png"><img src="assets/portfolio-thumbs/graphic-box.jpg" alt="GAMUS branding project" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="typography poster2.jpg"><img src="assets/portfolio-thumbs/graphic-typography.jpg" alt="Typography poster" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="96egg.jpg"><img src="assets/portfolio-thumbs/graphic-96egg.jpg" alt="Typography and logo artwork" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="Mockup2.jpg"><img src="assets/portfolio-thumbs/graphic-mockup.jpg" alt="Logo mockup" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="PhamThiNgocNga_D2010K1-01.jpg"><img src="assets/portfolio-thumbs/graphic-illustration.jpg" alt="Illustration artwork" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="ai_Artboard 1.jpg"><img src="assets/portfolio-thumbs/graphic-artboard.jpg" alt="Illustration artboard" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="bull-01.jpg"><img src="assets/portfolio-thumbs/graphic-bull.jpg" alt="Bull illustration" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="IM_FINAL.jpg"><img src="assets/portfolio-thumbs/graphic-composite.jpg" alt="Photoshop composite artwork" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="Ver2.jpeg"><img src="assets/portfolio-thumbs/graphic-ver2.jpg" alt="Photoshop artwork" loading="lazy" decoding="async"></a>
-					<a class="artwork-card lightbox" href="Redbull.jpg"><img src="assets/portfolio-thumbs/graphic-redbull.jpg" alt="Red Bull Photoshop artwork" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="large" href="box.png"><img src="assets/portfolio-thumbs/graphic-box.jpg" width="1144" height="1400" style="--artwork-ratio: 1144 / 1400" alt="GAMUS branding project" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="small" href="Mockup2.jpg"><img src="assets/portfolio-thumbs/graphic-mockup.jpg" width="1400" height="1050" style="--artwork-ratio: 1400 / 1050" alt="Logo mockup" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="large" href="ai_Artboard 1.jpg"><img src="assets/portfolio-thumbs/graphic-artboard.jpg" width="787" height="1400" style="--artwork-ratio: 787 / 1400" alt="Illustration artboard" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="medium" href="96egg.jpg"><img src="assets/portfolio-thumbs/graphic-96egg.jpg" width="1400" height="933" style="--artwork-ratio: 1400 / 933" alt="Typography and logo artwork" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="small" href="bull-01.jpg"><img src="assets/portfolio-thumbs/graphic-bull.jpg" width="1008" height="1400" style="--artwork-ratio: 1008 / 1400" alt="Bull illustration" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="large" href="IM_FINAL.jpg"><img src="assets/portfolio-thumbs/graphic-composite.jpg" width="1000" height="1400" style="--artwork-ratio: 1000 / 1400" alt="Photoshop composite artwork" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="small" href="Redbull.jpg"><img src="assets/portfolio-thumbs/graphic-redbull.jpg" width="1400" height="1000" style="--artwork-ratio: 1400 / 1000" alt="Red Bull Photoshop artwork" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="large" href="PhamThiNgocNga_D2010K1-01.jpg"><img src="assets/portfolio-thumbs/graphic-illustration.jpg" width="1000" height="1400" style="--artwork-ratio: 1000 / 1400" alt="Illustration artwork" loading="lazy" decoding="async"></a>
+					<a class="artwork-card lightbox" data-size="medium" href="Ver2.jpeg"><img src="assets/portfolio-thumbs/graphic-ver2.jpg" width="989" height="1400" style="--artwork-ratio: 989 / 1400" alt="Photoshop artwork" loading="lazy" decoding="async"></a>
 				</div>
 			</div>
 </section>
@@ -101,20 +101,19 @@
   <div class="jf-inner">
     <p class="jf-label">Have a project in mind?</p>
     <div class="jf-cta">
-      <h2><span>Let's work</span> <span><i>together.</i><b aria-hidden="true">✳</b></span></h2>
+      <h2><a href="contact.html" aria-haspopup="dialog"><span>Let's work</span> <span><i>together.</i><b aria-hidden="true">✳</b></span></a></h2>
     </div>
     <nav aria-label="Footer">
         <a href="index.html">Home</a>
         <a href="aboutme.html">About me</a>
         <a aria-current="page" href="portfolio.html">Design</a>
         <a href="photography.html">Photography</a>
-        <a href="contact.html">Contact</a>
       </nav>
-    <a class="jf-email" href="mailto:phnga2405@gmail.com">phnga2405@gmail.com</a>
+    <a class="jf-email" href="contact.html" aria-haspopup="dialog">phnga2405@gmail.com</a>
     <div class="jf-base"><span>© 2026 Nga Pham</span><span>Designed by Nga Pham</span></div>
   </div>
 </footer>
-<script defer src="jade-footer.js"></script>
+<script defer src="jade-footer.js?v=2"></script>
 
 
 
@@ -172,7 +171,7 @@ function topFunction() {
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.11.1/baguetteBox.min.js"></script>
 
-<script src="portfolio-graphic.js?v=4"></script>
+<script src="portfolio-graphic.js?v=7"></script>
 
 
 </body>

@@ -12,8 +12,10 @@
     <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.11.4/TweenMax.min.js"></script>
     <link rel="stylesheet" href="pages-fix.css?v=15">
-    <link rel="stylesheet" href="jade-footer.css?v=5">
+    <link rel="stylesheet" href="jade-footer.css?v=8">
   <link rel="stylesheet" href="about-editorial.css?v=23">
+  <link rel="stylesheet" href="contact-editorial.css?v=32">
+  <script defer src="contact-popup.js?v=8"></script>
 </head>
 <body class="about-page">
 <div class="cursor"></div>
@@ -30,7 +32,6 @@
           <li><a href="aboutme.html" class="color">About me</a></li>
           <li><a href="portfolio.html">Design</a></li>
           <li><a href="photography.html">Photography</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
 </div>
@@ -91,20 +92,19 @@
   <div class="jf-inner">
     <p class="jf-label">Have a project in mind?</p>
     <div class="jf-cta">
-      <h2><span>Let's work</span> <span><i>together.</i><b aria-hidden="true">✳</b></span></h2>
+      <h2><a href="contact.html" aria-haspopup="dialog"><span>Let's work</span> <span><i>together.</i><b aria-hidden="true">✳</b></span></a></h2>
     </div>
     <nav aria-label="Footer">
         <a href="index.html">Home</a>
         <a aria-current="page" href="aboutme.html">About me</a>
         <a href="portfolio.html">Design</a>
         <a href="photography.html">Photography</a>
-        <a href="contact.html">Contact</a>
       </nav>
-    <a class="jf-email" href="mailto:phnga2405@gmail.com">phnga2405@gmail.com</a>
+    <a class="jf-email" href="contact.html" aria-haspopup="dialog">phnga2405@gmail.com</a>
     <div class="jf-base"><span>© 2026 Nga Pham</span><span>Designed by Nga Pham</span><a class="bio-top" href="#">Back to top ↑</a></div>
   </div>
 </footer>
-<script defer src="jade-footer.js"></script>
+<script defer src="jade-footer.js?v=2"></script>
 
 
 <script src="cursor.js"></script>

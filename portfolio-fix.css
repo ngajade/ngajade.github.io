@@ -801,45 +801,18 @@ img {
    ============================================================= */
 #graphic-design.artwork-reel {
 	width: 100%;
-	padding: 112px 0 120px;
+	padding: 72px 0 120px;
 	overflow: hidden;
 }
 #graphic-design .artwork-reel-heading {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 18px;
-	padding: 0 32px;
-	margin-bottom: 48px;
-	text-align: center;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	align-items: end;
+	gap: clamp(20px, 2.65vw, 38px);
+	margin-bottom: 88px;
+	text-align: left;
 }
-#graphic-design .artwork-reel-heading .maintitle {
-	margin: 0;
-	font-size: 60px;
-	line-height: 1.2;
-}
-#graphic-design .graphic-design-title {
-	display: flex;
-	align-items: baseline;
-	justify-content: center;
-	font-family: Ogg, serif;
-	font-weight: 400;
-	letter-spacing: -.025em;
-	white-space: nowrap;
-}
-#graphic-design .graphic-design-title em {
-	display: inline-block;
-	margin-right: .1em;
-	font-family: 'Mrs Saint Delafield', cursive;
-	font-size: .58em;
-	font-weight: 400;
-	line-height: 1;
-	letter-spacing: 0;
-	text-transform: lowercase;
-	transform: translateY(.08em) rotate(-6deg);
-}
-#graphic-design .graphic-design-title span { display: inline-block; }
-#graphic-design .artwork-reel-heading .dec { margin: 0; }
+#graphic-design .artwork-reel-heading > .editorial-eyebrow { justify-self: end; text-align: right; }
 #graphic-design .gamus-feature {
 	width: min(1280px, calc(100% - 64px));
 	margin: 0 auto 56px;
@@ -912,7 +885,8 @@ img {
 }
 #graphic-design .artwork-reel-viewport {
 	width: 100%;
-	--reel-gap: clamp(12px, 1.05vw, 16px);
+	--reel-gap: clamp(8px, .75vw, 12px);
+	--reel-height: clamp(230px, 29vw, 460px);
 	overflow-x: auto;
 	scrollbar-width: none;
 	-webkit-overflow-scrolling: touch;
@@ -923,6 +897,7 @@ img {
 #graphic-design .artwork-reel-viewport.is-dragging { cursor: grabbing; }
 #graphic-design .artwork-reel-track {
 	display: flex;
+	align-items: flex-end;
 	width: max-content;
 	gap: var(--reel-gap);
 	padding: 0;
@@ -931,57 +906,43 @@ img {
 	position: relative;
 	display: block;
 	flex: 0 0 auto;
-	width: clamp(216px, 24vw, 304px);
-	max-width: max(168px, 48vw);
-	aspect-ratio: 3 / 4;
-	overflow: hidden;
-	background: #e9e5df;
 }
+#graphic-design .artwork-card[data-size="medium"] { --artwork-scale: .8; }
+#graphic-design .artwork-card[data-size="small"] { --artwork-scale: .63; }
 #graphic-design .artwork-card img {
 	display: block;
-	width: 100% !important;
-	height: 100% !important;
+	width: min(78vw, calc(var(--reel-height) * var(--artwork-scale, 1) * (var(--artwork-ratio)))) !important;
+	height: auto !important;
 	max-width: none !important;
-	object-fit: cover;
+	aspect-ratio: var(--artwork-ratio);
+	object-fit: contain;
 	pointer-events: none;
 	-webkit-user-drag: none;
-	transition: transform .65s cubic-bezier(.22,1,.36,1);
 }
 #graphic-design .artwork-card:focus-visible {
 	outline: 2px solid currentColor;
 	outline-offset: -3px;
 }
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-	#graphic-design .artwork-reel-viewport:not(.is-dragging) .artwork-card:hover img {
-		transform: scale(1.035);
-	}
-}
 
 @media screen and (max-width: 1024px) {
-	#graphic-design.artwork-reel { padding: 96px 0 104px; }
-	#graphic-design .artwork-reel-heading { margin-bottom: 36px; }
+	#graphic-design.artwork-reel { padding: 64px 0 104px; }
+	#graphic-design .artwork-reel-heading { margin-bottom: 68px; }
 	#graphic-design .gamus-feature { width: calc(100% - 40px); margin-bottom: 44px; }
 	#graphic-design .gamus-feature > a { grid-template-columns: minmax(0, 1.35fr) minmax(240px, .8fr); gap: 28px; }
 	#graphic-design .gamus-feature-image { width: min(100%, 520px); }
 }
 @media screen and (max-width: 640px) {
-	#graphic-design.artwork-reel { padding: 84px 0 92px; }
+	#graphic-design.artwork-reel { padding: 58px 0 92px; }
 	#graphic-design .artwork-reel-heading {
-		align-items: center;
-		padding: 0 20px;
-		margin-bottom: 28px;
-		text-align: center;
+		grid-template-columns: minmax(0, 1fr);
+		margin-bottom: 60px;
 	}
-	#graphic-design .artwork-reel-heading .maintitle { font-size: clamp(27px, 8vw, 36px) !important; }
+	#graphic-design .artwork-reel-heading > .editorial-eyebrow { justify-self: start; text-align: left; }
 	#graphic-design .gamus-feature { width: calc(100% - 40px); margin-bottom: 36px; }
 	#graphic-design .gamus-feature > a { grid-template-columns: 1fr; gap: 22px; padding: 32px 0; }
 	#graphic-design .gamus-feature-image img { aspect-ratio: 4 / 3; }
 	#graphic-design .gamus-feature-info { gap: 16px; }
 	#graphic-design .gamus-feature h2 { font-size: 34px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-	#graphic-design .artwork-card img { transition: none; }
 }
 
 

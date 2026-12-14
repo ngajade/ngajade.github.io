@@ -12,6 +12,8 @@
 #footer .jf-label { font: 500 11px/1.5 "Encode Sans",Arial,sans-serif; letter-spacing: .14em; text-transform: uppercase; }
 #footer .jf-cta { grid-column:1; display:flex; justify-content:space-between; align-items:center; padding: 36px 0; }
 #footer .jf-cta h2 { font: 400 clamp(64px,9vw,120px)/.95 Ogg,serif; letter-spacing: -.045em; text-transform:none; }
+#footer .jf-cta a { display:block; }
+#footer :is(.jf-cta a, .jf-email):focus-visible { outline:2px solid #ff663d; outline-offset:6px; }
 .jf-cta h2 span { display:block; white-space:nowrap; }
 #footer .jf-cta b { display:inline-block; vertical-align:top; margin: .45em 0 0 .65em; font: 400 .22em/1 Arial,sans-serif; color: var(--accent); }
 #footer .jf-email {
