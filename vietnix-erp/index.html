@@ -454,8 +454,8 @@
   color:transparent!important;
   line-height:24px
 }
-.nav-links a:before,
-.nav-links a:after{
+:is(.nav-links, .brand) a:before,
+:is(.nav-links, .brand) a:after{
   content:attr(data-motion-label);
   position:absolute;
   left:0;
@@ -464,11 +464,11 @@
   transform:translate3d(0,0,0);
   transition:transform .42s cubic-bezier(.22,1,.36,1),color .25s ease
 }
-.nav-links a:after{transform:translate3d(0,100%,0);color:var(--ink)}
-.nav-links a:hover:before,
-.nav-links a:focus-visible:before{transform:translate3d(0,-100%,0)}
-.nav-links a:hover:after,
-.nav-links a:focus-visible:after{transform:translate3d(0,0,0)}
+:is(.nav-links, .brand) a:after{transform:translate3d(0,100%,0);color:var(--ink)}
+:is(.nav-links, .brand) a:hover:before,
+:is(.nav-links, .brand) a:focus-visible:before{transform:translate3d(0,-100%,0)}
+:is(.nav-links, .brand) a:hover:after,
+:is(.nav-links, .brand) a:focus-visible:after{transform:translate3d(0,0,0)}
 .nav-links a.active:before,
 .nav-links a.active:after{color:var(--ink)}
 
@@ -1007,7 +1007,28 @@
     @media (max-width: 800px) { #system { padding-bottom: 32px; } }
     #system .foundation-head { height: auto; min-height: 0; }
     #system .foundation .accordion { margin-top: 24px; }
-  </style>
+
+    .nav .brand { white-space:nowrap; }
+    .brand-project { font:400 15px/24px var(--ui); letter-spacing:-.005em; color:var(--ink70); }
+    .nav.is-scrolled .brand-project { font-size:14px; }
+    .brand a[data-motion-label] {
+      position:relative; display:inline-block; overflow:hidden;
+      vertical-align:bottom; color:transparent;
+    }
+    .brand a:first-child::before { color:var(--ink); }
+    .brand-project a:first-child::before { color:var(--ink70); }
+    @media(prefers-reduced-motion:reduce){
+      .brand a[data-motion-label]{color:inherit}
+      .brand a[data-motion-label]::before,.brand a[data-motion-label]::after{content:none}
+      .brand a:hover{text-decoration:underline}
+    }
+    @media (min-width:801px) and (max-width:1200px) {
+      .nav .brand { font-size:16px; }
+      .nav .nav-links, .nav.is-scrolled .nav-links { gap:8px; font-size:13px; }
+      .nav .brand-project, .nav.is-scrolled .brand-project { font-size:13px; }
+      .nav.is-scrolled .nav-inner { width:calc(100% - 24px); }
+    }
+</style>
   <style>
     .language-switch{display:flex;flex:none;gap:2px;margin-left:24px;padding:3px;border:1px solid var(--line);border-radius:24px}
     .language-switch button{border:0;border-radius:20px;background:transparent;color:var(--ink70);font:500 12px/20px var(--body-font);min-width:40px;min-height:36px;cursor:pointer}
@@ -1174,18 +1195,64 @@
       .nav .language-switch { margin-left:8px; }
     }
     .nav.is-scrolled .nav-links { font-size:14px; }
+    @media(min-width:801px) and (max-width:1000px){
+      .nav .menu{display:block;margin-left:12px}
+      .nav .language-switch{margin-left:auto}
+      .nav .nav-links{
+        display:none;position:absolute;inset:100% 0 auto;margin:0;
+        padding:8px 16px 16px;background:white;border:1px solid var(--line);
+        border-radius:16px;gap:0;
+      }
+      .menu-open .nav .nav-links{display:grid}
+      .nav .nav-links a{padding:12px 0}
+    }
+    @media(max-width:800px){
+      body:not(.menu-open) .nav-links{visibility:hidden}
+    }
+    @media(max-width:360px){
+      body:not(.menu-open) .nav.is-scrolled .nav-inner{width:calc(100% - 16px);padding-inline:8px}
+    }
+    @media(max-width:390px){
+      .nav .brand{font-size:16px}
+      .nav .brand-project{font-size:13px}
+      .nav .language-switch{margin-left:auto}
+      .nav .language-switch button{min-width:32px}
+      .nav .nav-inner .menu{flex:none;margin-left:4px}
+    }
+    @media(min-width:801px) and (max-width:1200px){
+      .footer .footer-inner{width:min(calc(100% - 48px),960px)}
+    }
+    @media(max-width:800px){
+      .wrap,.footer .footer-inner{width:calc(100% - 40px)}
+    }
+    @media(max-width:520px){
+      .wrap,.footer .footer-inner{width:calc(100% - 32px)}
+    }
+    .hero .hero-intro{height:auto}
+    .hero .hero-title{max-width:100%}
+    .hero .hero-copy :is(.lead,.detail){max-width:100%;height:auto}
+    @media(max-width:1200px){
+      .migration .migration-head h2{font-size:clamp(36px,5.5vw,66px);line-height:1.12;text-wrap:balance}
+    }
+    @media(max-width:1000px){
+      .hero .hero-info{grid-template-columns:minmax(0,1fr);gap:28px}
+    }
+    @media(max-width:650px){
+      .migration-head h2 br{display:none}
+      .migration-head h2{white-space:normal}
+    }
     @media(prefers-reduced-motion:reduce) { .nav-inner { transition:none; } }
 </style>
 </head>
 <body>
-  <header class="nav"><div class="wrap nav-inner"><a class="brand" href="#top">Vietnix ERP</a><nav class="nav-links" aria-label="Điều hướng case study"><a href="#context">Vai trò</a><a href="#migration">Bối cảnh</a><a href="#capabilities">Phạm vi tính năng</a><a href="#process">Workflow</a><a href="#account-context">Case study</a><a href="#system">Design system</a><a href="#screens">Màn hình</a></nav><button class="menu" type="button" aria-label="Mở menu" aria-expanded="false"></button></div></header>
+  <header class="nav"><div class="wrap nav-inner"><div class="brand"><a aria-label="Nga Pham" data-motion-label="Nga Pham" href="https://ngajade.github.io/portfolio.html">Nga Pham</a> <span class="brand-project"><span aria-hidden="true">|</span> <a aria-label="Vietnix ERP" data-motion-label="Vietnix ERP" href="#top">Vietnix ERP</a></span></div><nav class="nav-links" aria-label="Điều hướng case study"><a href="#context">Vai trò</a><a href="#migration">Bối cảnh</a><a href="#capabilities">Phạm vi tính năng</a><a href="#process">Workflow</a><a href="#account-context">Case study</a><a href="#system">Design system</a><a href="#screens">Màn hình</a></nav><button class="menu" type="button" aria-label="Mở menu" aria-expanded="false"></button></div></header>
   <main id="top">
     <section class="hero"><div class="wrap hero-inner">
       <div class="hero-intro"><div class="hero-title reveal"><h1 class="display title-xl">ERP - Platform Migration<br>&amp; System Redesign</h1></div><div class="hero-info"><div class="hero-copy reveal"><p class="lead">Thiết kế lại trải nghiệm Vietnix ERP khi chuyển từ WHMCS sang hệ thống tự xây dựng cho cả Client Portal và Admin Portal.</p><p class="detail">Đây là bài toán thiết kế chịu ràng buộc về Data Migration, không đơn thuần là thay đổi giao diện. Hệ thống mới đồng thời tối ưu trải nghiệm Client Portal và hiệu suất vận hành Admin Portal, đồng thời duy trì tư duy quen thuộc để đảm bảo quá trình chuyển giao liền mạch.</p></div><dl class="meta-list reveal"><div class="meta-row"><dt>Vai trò</dt><dd>UX/UI Product Designer</dd></div><div class="meta-row"><dt>Thời gian</dt><dd>01 - 10/2026</dd></div><div class="meta-row"><dt>Nền tảng</dt><dd>Client Portal &amp; Admin Portal</dd></div></dl></div></div>
       <div class="hero-media reveal"><img src="assets/01-hero-erp-platform-overview.jpg" alt="Laptop hiển thị dashboard Vietnix ERP" fetchpriority="high"></div>
       <div class="role" id="context"><div class="role-copy reveal"><p class="eyebrow">01 - Vai trò</p><h2 class="display">Mình đã làm những gì</h2><p>Là UX/UI Product Designer duy nhất trong team, mình phân tích tài liệu nghiệp vụ và hệ thống cũ, thiết kế luồng và giao diện cho hai portal, xây dựng Design System, rồi phối hợp với Development trong quá trình triển khai.</p></div><div class="role-work"><div class="role-stats reveal"><div class="role-stat"><strong data-count="2">2</strong><span>Hệ thống (Client + Admin Portal)</span><small>Dùng chung một bộ giao diện</small></div><div class="role-stat"><strong data-count="5" data-suffix="+">5+</strong><span>Nhóm tính năng</span><small>Khách hàng, đơn hàng, dịch vụ, hóa đơn, hỗ trợ…</small></div><div class="role-stat"><strong data-count="100" data-suffix="+">100+</strong><span>Màn hình đã thiết kế</span></div></div><div class="work-list"><div class="work-item reveal"><i></i><p><strong>Xây dựng bộ Design System từ đầu</strong> - bộ quy chuẩn dùng chung giữ cho toàn bộ sản phẩm nhất quán.</p></div><div class="work-item reveal"><i></i><p><strong>Thiết kế giao diện end-to-end cho toàn bộ dự án</strong> - thiết kế các luồng quản lý khách hàng, đơn hàng, thanh toán và vận hành trên cả hai portal.</p></div><div class="work-item reveal"><i></i><p><strong>Chuẩn hoá các mẫu design patterns</strong> - List, Detail, Dashboard, File Manager, Chat/Conversation.</p></div><div class="work-item reveal"><i></i><p><strong>Ứng dụng AI vào quy trình thiết kế</strong> - dùng AI để hỗ trợ research từ tài liệu nghiệp vụ và hệ thống hiện có, đồng thời dựng prototype tương tác để kiểm tra luồng và lấy phản hồi từ team.</p></div></div></div></div>
     </div></section>
-    <section class="migration dark" id="migration"><div class="wrap migration-inner"><div class="migration-head reveal"><p class="eyebrow">02 - Bối cảnh</p><h2 class="display">Từ nền tảng mua sẵn sang<br>hệ thống tự xây dựng</h2></div><div class="problem-grid"><article class="problem-card reveal"><h3>Vấn đề</h3><p>Vietnix sử dụng WHMCS - nền tảng quản lý hosting sẵn có nhưng khó tùy biến theo nghiệp vụ riêng và có giới hạn khi tích hợp, mở rộng.</p></article><article class="problem-card reveal"><h3>Bài toán đặt ra</h3><p>Thiết kế trải nghiệm cho hệ thống ERP hosting tự xây dựng, trong bối cảnh cần chuyển dữ liệu của hàng chục nghìn khách hàng. Hai portal phải hỗ trợ nhu cầu quản lý dịch vụ của Client và quy trình vận hành của Admin.</p></article></div><div class="comparison"><figure class="compare-item before reveal"><div class="compare-media"><img src="assets/02-context-whmcs-before.jpg" alt="Giao diện WHMCS cũ" loading="lazy"></div><figcaption>Hệ thống WHMCS cũ</figcaption></figure><div class="compare-arrow">→</div><figure class="compare-item after reveal"><div class="compare-media"><img src="assets/02-context-vietnix-erp-after.jpg" alt="Giao diện Vietnix ERP mới trên laptop" loading="lazy"></div><figcaption>Hệ thống Vietnix ERP mới</figcaption></figure></div></div></section>
+    <section class="migration dark" id="migration"><div class="wrap migration-inner"><div class="migration-head reveal"><p class="eyebrow">02 - Bối cảnh</p><h2 class="display">Từ nền tảng mua sẵn sang <br>hệ thống tự xây dựng</h2></div><div class="problem-grid"><article class="problem-card reveal"><h3>Vấn đề</h3><p>Vietnix sử dụng WHMCS - nền tảng quản lý hosting sẵn có nhưng khó tùy biến theo nghiệp vụ riêng và có giới hạn khi tích hợp, mở rộng.</p></article><article class="problem-card reveal"><h3>Bài toán đặt ra</h3><p>Thiết kế trải nghiệm cho hệ thống ERP hosting tự xây dựng, trong bối cảnh cần chuyển dữ liệu của hàng chục nghìn khách hàng. Hai portal phải hỗ trợ nhu cầu quản lý dịch vụ của Client và quy trình vận hành của Admin.</p></article></div><div class="comparison"><figure class="compare-item before reveal"><div class="compare-media"><img src="assets/02-context-whmcs-before.jpg" alt="Giao diện WHMCS cũ" loading="lazy"></div><figcaption>Hệ thống WHMCS cũ</figcaption></figure><div class="compare-arrow">→</div><figure class="compare-item after reveal"><div class="compare-media"><img src="assets/02-context-vietnix-erp-after.jpg" alt="Giao diện Vietnix ERP mới trên laptop" loading="lazy"></div><figcaption>Hệ thống Vietnix ERP mới</figcaption></figure></div></div></section>
     <section class="capabilities" id="capabilities" aria-labelledby="capabilities-title"><div class="wrap capabilities-inner">
       <div class="capabilities-head reveal"><div><p class="eyebrow">03 - Phạm vi tính năng</p><h2 class="display" id="capabilities-title">Nghiệp vụ cốt lõi</h2></div><p>Admin Portal hỗ trợ đội ngũ vận hành; Client Portal giúp khách hàng theo dõi và tự xử lý những công việc liên quan đến dịch vụ.</p></div>
       <ol class="capabilities-list">
