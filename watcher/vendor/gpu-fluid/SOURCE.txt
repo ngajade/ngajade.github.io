@@ -1,0 +1,11 @@
+GPU Fluid Experiments by haxiomic (Alexander Pankhurst)
+License: see LICENSE.txt.
+
+Unmodified browser build:
+https://github.com/haxiomic/GPU-Fluid-Experiments/tree/fa398a3085e08f9740b10a8e0f177204cdb9b6f3/html5
+
+Original project source and build files:
+https://github.com/haxiomic/GPU-Fluid-Experiments/tree/20210bd9e64884146a73e6cedc0c696ca50bd0fd
+
+The local wrapper hides the demo controls and disables its analytics callback.
+Watcher forwards pointer coordinates to the original Lime runtime.

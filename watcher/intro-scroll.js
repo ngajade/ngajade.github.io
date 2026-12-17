@@ -5,6 +5,16 @@ async function initIntroScroll() {
   if (!window.gsap || !window.SplitText || !window.ScrollTrigger) return;
   gsap.registerPlugin(SplitText, ScrollTrigger);
   gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+    const cover = document.querySelector('.cover');
+    gsap.fromTo(cover.querySelector('img'), {yPercent:0}, {
+      yPercent:() => matchMedia('(max-width: 760px)').matches ? 14 : 23,
+      ease:'none',
+      scrollTrigger:{
+        trigger:cover, start:'top top', end:'bottom top',
+        scrub:true, invalidateOnRefresh:true
+      }
+    });
+
     const title = document.querySelector('.project-header h1');
     const description = document.querySelector('.project-description');
     const characters = SplitText.create(title, {type:'chars'});
