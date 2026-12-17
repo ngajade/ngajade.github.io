@@ -42,6 +42,24 @@ async function initIntroScroll() {
       scrollTrigger:{trigger:summary, start:'top 94%', end:'center 65%', scrub:.35}
     });
 
+    for (const card of document.querySelectorAll('.gallery-grid .screen-card')) {
+      const media = card.querySelector('.screen-media');
+      const image = media.querySelector('img');
+      const caption = card.querySelector('figcaption');
+      if (image) {
+        gsap.from(image, {
+          scale:1.15, duration:1.4, ease:'power3.out', clearProps:'transform',
+          scrollTrigger:{trigger:media, start:'clamp(top 90%)', once:true}
+        });
+      }
+      if (caption) {
+        gsap.from(caption, {
+          opacity:0, y:20, duration:.8, ease:'power3.out', clearProps:'transform,opacity',
+          scrollTrigger:{trigger:caption, start:'clamp(top 90%)', once:true}
+        });
+      }
+    }
+
     return () => {
       characters.revert();
       lines.revert();

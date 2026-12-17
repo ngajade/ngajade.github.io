@@ -26,7 +26,7 @@ const revealObserver = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
 
 cards.forEach((card, index) => {
-  const fileNumber = String(index + 1).padStart(2, '0');
+  const fileNumber = card.dataset.asset;
   const image = new Image();
   const media = card.querySelector('.screen-media');
   let pngFallbackUsed = false;
