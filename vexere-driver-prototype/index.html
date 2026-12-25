@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="icon" href="./assets/vexere-BdnBlA4M.svg" type="image/svg+xml" />
+    <title>Khai báo tài xế và Kiểm tra xe trước khi xuất bến · Vexere</title>
+    <script type="module" crossorigin src="./assets/index-3CSk-Ha_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-msq0DrF7.css">
+  </head>
+  <body id="top">
+    <header>
+      <div class="topbar">
+        <a class="identity" href="#top"
+          ><img src="./assets/vexere-BdnBlA4M.svg" alt="Vexere" /><span
+            >Case study UX</span
+          ></a
+        >
+        <div class="header-actions">
+          <a
+            class="primary"
+            data-prototype
+            target="_blank"
+            rel="noopener"
+            >Interactive Prototype ↗</a
+          >
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="mast">
+        <span>Vexere · Case study UX</span>
+        <h1>Khai báo tài xế và Kiểm tra xe trước khi xuất bến</h1>
+        <p>Thiết kế lại trải nghiệm khai báo tài xế và kiểm tra xe trước xuất bến, giúp tài xế dễ thực hiện nhiệm vụ, cung cấp đủ minh chứng và xử lý phản hồi sau xét duyệt.</p>
+      </div>
+      <figure class="hero">
+        <div>
+          <img
+            loading="eager"
+            src="./assets/driver-G6r_TF8G.png"
+            alt="Khai báo tài xế theo hai nhóm"
+          /><img
+            loading="eager"
+            src="./assets/home-CnvFK2L_.png"
+            alt="Tổng quan hai nhiệm vụ"
+          /><img
+            loading="eager"
+            src="./assets/vehicle-DwIncdDE.png"
+            alt="Kiểm tra xe và yêu cầu ảnh"
+          />
+        </div>
+      </figure>
+
+      <div class="layout">
+        <aside id="contents">
+          <div class="toc" open>
+            <button class="toc-toggle" aria-controls="article-tree" aria-expanded="true">Mục lục <span></span></button>
+            <nav id="article-tree" aria-label="Mục lục bài viết">
+              <div class="branch">
+                <div class="branch-title">
+                  <a href="#understand">1. Đề bài và phạm vi</a>
+                  <button type="button" aria-label="Mục con của Đề bài và phạm vi" aria-controls="tree-understand" aria-expanded="false"></button>
+                </div>
+                <div class="children" id="tree-understand" hidden>
+                  <a href="#product-context">1.1. Product Context</a>
+                  <a href="#target-users">1.2. Target Users</a>
+                  <a href="#scope">1.3. Design Scope</a>
+                </div>
+              </div>
+              <div class="branch">
+                <div class="branch-title">
+                  <a href="#discover">2. Khảo sát và xác định vấn đề</a>
+                  <button type="button" aria-label="Mục con của Khảo sát và xác định vấn đề" aria-controls="tree-discover" aria-expanded="false"></button>
+                </div>
+                <div class="children" id="tree-discover" hidden>
+                  <a href="#research">2.1. Research Approach</a>
+                  <a href="#initial-ux-audit">2.2. Task Execution</a>
+                  <a href="#investigate">2.3. Declaration Lifecycle</a>
+                </div>
+              </div>
+              <div class="branch">
+                <div class="branch-title">
+                  <a href="#design">3. Giải pháp thiết kế</a>
+                  <button type="button" aria-label="Mục con của Giải pháp thiết kế" aria-controls="tree-design" aria-expanded="false"></button>
+                </div>
+                <div class="children" id="tree-design" hidden>
+                  <a href="#s01">3.1. Task Overview</a>
+                  <a href="#form-structure">3.2. Enhanced Single Form</a>
+                  <a href="#s04">3.3. Adaptive Camera</a>
+                  <a href="#s02">3.4. Smart Reuse</a>
+                  <a href="#s05">3.5. Contextual Bulk Action</a>
+                  <a href="#s06">3.6. Inline Validation</a>
+                  <a href="#s07">3.7. Sticky Progress</a>
+                  <a href="#s08">3.8. State-driven Declaration &amp; Recovery</a>
+                </div>
+              </div>
+              <div class="branch">
+                <div class="branch-title">
+                  <a href="#refine">4. Định hướng thiết kế giao diện</a>
+                  <button type="button" aria-label="Mục con của Định hướng thiết kế giao diện" aria-controls="tree-refine" aria-expanded="false"></button>
+                </div>
+                <div class="children" id="tree-refine" hidden>
+                  <a href="#visual-direction">4.1. Visual Direction</a>
+                  <a href="#foundation">4.2. Brand Foundation &amp; Design System</a>
+                  <a href="#deliverables">4.3. Design Deliverables</a>
+                </div>
+              </div>
+              <div class="branch">
+                <div class="branch-title">
+                  <a href="#reflect">5. Tổng kết</a>
+                  <button type="button" aria-label="Mục con của Tổng kết" aria-controls="tree-reflect" aria-expanded="false"></button>
+                </div>
+                <div class="children" id="tree-reflect" hidden>
+                  <a href="#design-outcomes">5.1. Design Outcomes</a>
+                  <a href="#business-questions">5.2. Business Assumptions &amp; Open Questions</a>
+                  <a href="#ai-disclosure">5.3. AI Disclosure</a>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </aside>
+        <article>
+<section id="understand" class="landing-chapter">
+<h2>1. Đề bài và phạm vi</h2>
+<span id="brief" class="section-alias" aria-hidden="true"></span>
+<h3 id="product-context">1.1. Product Context · Bối cảnh</h3>
+<p>Trước khi xuất bến, tài xế cần thực hiện khai báo thông tin cá nhân và kiểm tra tình trạng phương tiện trên ứng dụng <strong>Vexere: Tài xế</strong> nhằm đáp ứng yêu cầu an toàn và tuân thủ quy định.</p>
+<p>Nhiệm vụ này kết hợp giữa thao tác trên ứng dụng và hoạt động kiểm tra thực tế, bao gồm cung cấp thông tin, xác nhận kết quả và ghi nhận minh chứng.</p>
+<p><strong>Đối tượng sử dụng chính:</strong> Tài xế thực hiện khai báo trước chuyến đi.</p>
+<p><strong>Bên liên quan:</strong> Người phụ trách tiếp nhận và xét duyệt khai báo.</p>
+<h3 id="target-users">1.2. Target Users · Đối tượng người dùng</h3>
+<h4>Primary User · Tài xế</h4>
+<p>Người trực tiếp thực hiện khai báo thông tin, kiểm tra phương tiện, cung cấp minh chứng và xử lý các yêu cầu bổ sung trước chuyến đi.</p>
+<h4>Related Stakeholder · Người phụ trách xét duyệt</h4>
+<p>Người tiếp nhận, kiểm tra và phản hồi kết quả khai báo. Trải nghiệm của nhóm này không thuộc phạm vi thiết kế trực tiếp nhưng có ảnh hưởng đến cách tài xế xử lý khai báo sau khi gửi.</p>
+<h3 id="scope">1.3. Design Scope · Phạm vi</h3>
+<p>Bài làm tập trung vào hai nhiệm vụ chính:</p>
+<div class="matrix" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Nhiệm vụ</th><th scope="col">Phạm vi khảo sát</th></tr></thead>
+    <tbody>
+      <tr><td>Khai báo thông tin tài xế</td><td>7 hạng mục liên quan đến thông tin, giấy tờ và điều kiện của tài xế.</td></tr>
+      <tr><td>Kiểm tra xe trước xuất bến</td><td>25 hạng mục liên quan đến tình trạng phương tiện và các yêu cầu kiểm tra.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Phạm vi cải tiến bao gồm:</p>
+<ul>
+  <li>Nhận biết nhiệm vụ và trạng thái khai báo.</li>
+  <li>Nhập thông tin, xác nhận kết quả và cung cấp minh chứng.</li>
+  <li>Kiểm tra tính đầy đủ của dữ liệu trước khi gửi.</li>
+  <li>Theo dõi trạng thái và phản hồi xét duyệt.</li>
+  <li>Chỉnh sửa, bổ sung, hủy và xử lý các tình huống gián đoạn.</li>
+</ul>
+<p>Các quy tắc nghiệp vụ chưa được xác nhận sẽ được trình bày dưới dạng Business Assumptions.</p>
+</section>
+<section id="discover" class="landing-chapter">
+<h2>2. Khảo sát và xác định vấn đề</h2>
+<h3 id="research">2.1. Research Approach · Phương pháp khảo sát</h3>
+<p>Tôi tập trung phân tích trải nghiệm hiện tại theo hai giai đoạn: thực hiện khai báo và xử lý kết quả sau khi gửi.</p>
+<p><strong>Research Methods</strong></p>
+<ul class="task-scope-list" role="list">
+  <li><strong>UX Audit:</strong> Đánh giá giao diện, tương tác và phản hồi của hệ thống.</li>
+  <li><strong>Task Analysis:</strong> Phân tích trình tự thực hiện, thao tác lặp và yêu cầu dữ liệu.</li>
+  <li><strong>State Analysis:</strong> Đối chiếu trạng thái xét duyệt, hiệu lực và quyền thao tác.</li>
+</ul>
+<p>Sự khác biệt về yêu cầu dữ liệu giữa các hạng mục là cơ sở để phân tích cách tổ chức biểu mẫu và tối ưu tương tác.</p>
+<p><strong>Research Limitations</strong></p>
+<p>Khảo sát dựa trên việc rà soát luồng và giao diện hiện tại. Các nhận định về hành vi và mức độ ảnh hưởng cần được hỏi lại nghiệp vụ và kiểm chứng trực tiếp với tài xế.</p>
+<h3 id="initial-ux-audit">2.2. Task Execution</h3>
+<p><em>Trải nghiệm thực hiện nhiệm vụ</em></p>
+<h4 id="uxf-t01" class="finding-title">Chưa rõ việc cần làm tiếp theo</h4>
+<div><div><p>Hai bộ đếm 1/3 và 0/3 chưa giúp tài xế nhận biết nhiệm vụ nào cần thực hiện hoặc tiếp tục xử lý.</p></div>
+</div>
+<h4 id="uxf-t02" class="finding-title">Khó nhận biết yêu cầu minh chứng</h4>
+<div><div><p>Biểu mẫu chưa chỉ rõ mục nào bắt buộc có ảnh, nên tài xế phải theo dõi thanh tiến độ để nhận ra mình còn thiếu minh chứng. Với hạng mục cần cả kết quả kiểm tra và ảnh, bộ đếm “Đã khai báo” chỉ tăng sau khi tài xế chọn kết quả và thêm ảnh.</p></div>
+</div>
+<h4 id="uxf-t03" class="finding-title">Lựa chọn xác nhận chưa rõ nghĩa</h4>
+<div><div><p>Dấu ✓ và ✕ xuất hiện ở cả mục kiểm tra xe lẫn mục xác nhận giấy tờ mà thiếu nhãn giải thích. Tài xế có thể thắc mắc dấu ✓ dùng để đánh dấu đã kiểm tra hay để xác nhận hạng mục đạt yêu cầu.</p></div>
+</div>
+<h4 id="uxf-t04" class="finding-title">Thao tác chụp ảnh bị phân tách</h4>
+<p>Khi cần thêm minh chứng, tài xế mở camera từ hạng mục, chụp ảnh rồi quay về biểu mẫu. Với mục cần cả ảnh và kết quả, họ phải chuyển giữa hai màn hình để hoàn tất cùng một hạng mục. Nếu nhiều mục cần ảnh, thao tác mở camera và quay lại biểu mẫu lặp lại theo từng mục.</p>
+
+<h4 id="uxf-t05" class="finding-title">Chưa rõ phạm vi xác nhận hàng loạt</h4>
+<div><div><p>Nhãn “Đạt tất cả” chưa cho biết bấm nút sẽ đánh dấu Đạt cho các mục trong nhóm “Thông tin khác” hay xác nhận toàn bộ xe đạt yêu cầu. Tài xế cũng chưa biết các mục đã chọn “Không đạt” có bị đổi kết quả hay không.</p></div>
+</div>
+<h4 id="uxf-t06" class="finding-title">Khó xác định thông tin còn thiếu</h4>
+<div><div><p>Nút gửi bị vô hiệu hóa nhưng không chỉ rõ hạng mục còn thiếu. Tài xế có thể phải rà soát lại toàn bộ biểu mẫu gồm 25 hạng mục để tìm lỗi.</p></div>
+</div>
+<h4 id="uxf-t07" class="finding-title">Tiến độ dễ bị nhầm với kết quả kiểm tra</h4>
+<p>Bộ đếm số hạng mục đã hoàn thành được hiển thị cùng thông điệp kết quả kiểm tra, nhưng chưa làm rõ sự khác biệt giữa hai thông tin. Hoàn thành 25/25 hạng mục không đồng nghĩa với việc cả 25 hạng mục đều đạt yêu cầu.</p>
+
+<h3 id="investigate">2.3. Declaration Lifecycle</h3>
+<p>Sau khi gửi khai báo, tài xế cần biết kết quả xét duyệt, những hành động được phép thực hiện và cách xử lý khi có yêu cầu bổ sung. Tuy nhiên, giao diện hiện tại chưa thể hiện rõ các thông tin này.</p>
+<span id="additional-findings" class="section-alias" aria-hidden="true"></span><h4 id="uxf-l01" class="finding-title">Thông báo xét duyệt thiếu nhất quán</h4>
+<p>Biểu mẫu hiển thị trạng thái Không được duyệt, trong khi hộp thoại chỉnh sửa lại thông báo khai báo đang đợi duyệt. Sự mâu thuẫn này khiến tài xế khó xác định trạng thái thực tế và hành động cần thực hiện tiếp theo.</p>
+
+<h4 id="uxf-l03" class="finding-title">Chưa rõ nội dung cần điều chỉnh</h4>
+<div><div>
+  <p>Các hạng mục không được duyệt được đánh dấu bằng màu đỏ, nhưng chưa thấy lý do từ chối hoặc yêu cầu bổ sung cụ thể trong giao diện khảo sát.</p>
+  <p>Tài xế có thể nhận biết mục có vấn đề nhưng chưa biết cần sửa thông tin gì để đáp ứng yêu cầu xét duyệt.</p>
+</div>
+</div>
+
+<h4 id="uxf-l04" class="finding-title">Chưa phân biệt rõ tạo mới và khắc phục khai báo</h4>
+<p>Khi bản khai báo không được duyệt, tài xế vẫn có thể tiếp cận chức năng Tạo mới thông qua hộp thoại thông báo hiệu lực khai báo.</p>
+<p>Cách tổ chức này có thể khiến tài xế bắt đầu lại toàn bộ thay vì khắc phục những hạng mục chưa đáp ứng yêu cầu.</p>
+
+<h4 id="uxf-l05" class="finding-title">Chưa phân biệt hiệu lực và trạng thái xét duyệt</h4>
+<div><div>
+  <p>Thông báo khai báo còn hiệu lực xuất hiện ngay cả khi bản khai báo không được duyệt.</p>
+  <p>Giao diện chưa giải thích rõ sự khác biệt giữa thời hạn sử dụng của khai báo và kết quả xét duyệt, khiến tài xế có thể hiểu nhầm ý nghĩa của từng trạng thái.</p>
+</div>
+</div>
+<h4 id="key-insight">Key Insight</h4>
+<p>Vấn đề không chỉ nằm ở cách hiển thị trạng thái, mà còn ở việc chưa định hướng rõ tài xế cần làm gì với bản khai báo hiện tại.</p>
+<p>Giải pháp cần tổ chức thông tin và hành động phù hợp với từng trạng thái, ưu tiên khắc phục vấn đề và bảo toàn dữ liệu đã gửi.</p>
+</section>
+<section id="design" class="landing-chapter">
+<span id="explore" class="section-alias" aria-hidden="true"></span><span id="strategy" class="section-alias" aria-hidden="true"></span><span id="direction" class="section-alias" aria-hidden="true"></span><span id="alternatives" class="section-alias" aria-hidden="true"></span><span id="trade-offs" class="section-alias" aria-hidden="true"></span>
+<h2>3. Giải pháp thiết kế</h2>
+<p>Từ các vấn đề đã xác định, giải pháp tập trung cải thiện hai giai đoạn: thực hiện nhiệm vụ và xử lý khai báo sau khi gửi. Ưu tiên hạn chế sai sót và đảm bảo độ chính xác của thông tin trước khi tối ưu tốc độ thao tác.</p>
+<div class="landing-solution"><h3 id="s01">3.1. Task Overview · Làm rõ nhiệm vụ và hành động tiếp theo</h3>
+<figure><div class="shots">
+<img loading="lazy" src="./assets/rejected-overview-GpKxVYpE.png" alt="Tổng quan với hai nhiệm vụ và nút Bổ sung thông tin" />
+<img loading="lazy" src="./assets/approved-overview-DxhMtbbx.png" alt="Tổng quan khi đã duyệt hai nhiệm vụ" />
+</div></figure>
+<p>Thay vì sử dụng các bộ đếm khó diễn giải trên màn hình Tổng quan, mỗi nhiệm vụ được hiển thị cùng trạng thái và hành động tương ứng.</p>
+<p>Tài xế có thể nhận biết ngay nhiệm vụ nào cần khai báo, đang chờ duyệt hoặc cần điều chỉnh mà không phải mở từng biểu mẫu để kiểm tra.</p>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-t01">Chưa rõ việc cần làm tiếp theo</a></p>
+</div>
+<div class="landing-solution"><h3 id="form-structure">3.2. Enhanced Single Form · Tổ chức biểu mẫu theo yêu cầu thực hiện</h3>
+<figure><div class="shots">
+<img loading="lazy" src="./assets/brake-D9x9NDbS.png" alt="Mục kiểm tra xe có nhãn Đạt và Không đạt" />
+</div></figure>
+<p>Phân nhóm các hạng mục dựa trên yêu cầu minh chứng, giúp tài xế dễ nhận biết nội dung cần chụp ảnh và nội dung chỉ cần xác nhận.</p>
+<p>Thay thế các biểu tượng xác nhận đơn thuần bằng nhãn Đạt và Không đạt. Khi chọn Không đạt, trường nhập lý do xuất hiện ngay tại hạng mục.</p>
+<p>Tôi giữ cấu trúc Single Form để tài xế có thể rà soát và điều chỉnh bất kỳ hạng mục nào mà không phải chuyển qua nhiều bước.</p>
+<p><strong>Trade-off:</strong> Chấp nhận biểu mẫu dài để linh hoạt rà soát và chỉnh sửa các hạng mục.</p>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-t02">Khó nhận biết yêu cầu minh chứng</a>, <a href="#uxf-t03">Lựa chọn xác nhận chưa rõ nghĩa</a></p>
+</div>
+<div class="landing-solution"><h3 id="s04">3.3. Adaptive Camera · Hỗ trợ chụp ảnh theo từng hạng mục</h3>
+<figure><div class="shots three">
+<img loading="lazy" src="./assets/cool-C9umCcxl.png" alt="Khung ngắm nước làm mát" />
+<img loading="lazy" src="./assets/result-CybLllod.png" alt="Xem lại ảnh và chọn kết quả kiểm tra nước làm mát" />
+<img loading="lazy" src="./assets/returned-DKqAsphw.png" alt="Ảnh và kết quả hiện lại tại mục Nước làm mát" />
+</div><figcaption>Chụp theo hướng dẫn → Xác nhận → Quay về đúng mục.</figcaption></figure>
+<p>Camera hiển thị hướng dẫn phù hợp với nội dung cần chụp, hỗ trợ xem lại, chụp lại và bổ sung nhiều ảnh trong cùng một hạng mục.</p>
+<p>Sau khi lưu ảnh, tài xế quay về đúng vị trí đang thực hiện để tiếp tục khai báo.</p>
+<p>Không triển khai Continuous Capture qua nhiều hạng mục do chưa xác định được trình tự kiểm tra thực tế.</p>
+<p><strong>Trade-off:</strong> Chấp nhận mở camera theo từng hạng mục để giữ đúng ngữ cảnh kiểm tra.</p>
+<div class="single-image-layout">
+<figure><div class="shots">
+<img loading="lazy" src="./assets/gallery-BLAqGW8E.png" alt="Thư viện nhiều ảnh cho cùng mục nước làm mát" />
+</div></figure>
+<div class="single-image-copy"><p>Biểu mẫu gom nhiều ảnh vào một ô xem theo mục. Tài xế có thể chụp thêm góc khác mà vẫn giữ kết quả kiểm tra đã chọn. Chụp lại chỉ thay ảnh sau khi xác nhận, nên ảnh đã lưu vẫn còn nếu lần chụp mới bị bỏ hoặc camera gặp lỗi.</p></div>
+</div>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-t04">Thao tác chụp ảnh bị phân tách</a></p>
+</div>
+<div class="landing-solution"><h3 id="s02">3.4. Smart Reuse · Hạn chế cung cấp lại thông tin ít thay đổi</h3>
+<div class="single-image-layout">
+<figure><div class="shots">
+<img loading="lazy" src="./assets/reuse-hgyPw9xa.png" alt="Màn hình xem ảnh GPLX từ lần khai báo trước" />
+</div></figure>
+<div class="single-image-copy">
+  <p>Cho phép tài xế xem lại và lựa chọn sử dụng ảnh GPLX từ lần khai báo trước hoặc chụp ảnh mới.</p>
+  <p>Giải pháp chỉ áp dụng cho GPLX, không áp dụng với những minh chứng phản ánh tình trạng sức khỏe hoặc phương tiện tại thời điểm kiểm tra.</p>
+<p><strong>Trade-off:</strong> Giới hạn khả năng giảm thao tác để đảm bảo các minh chứng về tình trạng hiện tại được cập nhật.</p>
+  <p class="scan-note assumption-note">Điều kiện tái sử dụng GPLX cần được xác nhận thêm về nghiệp vụ.</p>
+</div>
+</div>
+<p class="finding-ref">Phát hiện liên quan · <a href="#uxf-t01">Chưa rõ việc cần làm tiếp theo</a></p>
+</div>
+<div class="landing-solution"><h3 id="s05">3.5. Contextual Bulk Action · Làm rõ phạm vi và hệ quả của xác nhận hàng loạt</h3>
+<figure><div class="shots">
+<img loading="lazy" src="./assets/bulk-CiI8Ehd-.png" alt="Đạt tất cả trong nhóm Thông tin khác" />
+<img loading="lazy" src="./assets/bulk-confirm-6gZGnYJW.png" alt="Cảnh báo ghi đè một kết quả Không đạt" />
+</div></figure>
+<p>Giữ chức năng Đạt tất cả đối với nhóm 20 hạng mục không bắt buộc hình ảnh nhằm duy trì hiệu quả thao tác.</p>
+<p>Trước khi áp dụng, hộp thoại xác nhận làm rõ phạm vi tác động và cảnh báo về những kết quả Không đạt có thể bị thay đổi.</p>
+<p>Tài xế có thể quay lại rà soát trước khi xác nhận.</p>
+<p><strong>Trade-off:</strong> Thêm một bước xác nhận để hạn chế ghi đè ngoài ý muốn.</p>
+<p class="scan-note assumption-note">Quy tắc ghi đè thực tế cần được xác minh.</p>
+<p><strong>Hạn chế:</strong> Nguy cơ bỏ qua cảnh báo vẫn tồn tại.</p>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-t03">Lựa chọn xác nhận chưa rõ nghĩa</a>, <a href="#uxf-t05">Chưa rõ phạm vi xác nhận hàng loạt</a></p>
+</div>
+<div class="landing-solution"><h3 id="s06">3.6. Inline Validation · Chỉ rõ thông tin còn thiếu và cách khắc phục</h3>
+<div class="single-image-layout">
+<figure><div class="shots">
+<img loading="lazy" src="./assets/missing-Briy0QKq.png" alt="Cuộn tới Nước làm mát còn thiếu ảnh ở mốc 24/25" />
+</div></figure>
+<div class="single-image-copy">
+  <p>Thay vì vô hiệu hóa nút gửi mà không giải thích nguyên nhân, hệ thống kiểm tra dữ liệu khi tài xế thực hiện gửi khai báo.</p>
+  <p>Biểu mẫu tự động cuộn đến hạng mục chưa hợp lệ và hiển thị yêu cầu bổ sung ngay tại vị trí đó, giúp tài xế không phải rà soát lại toàn bộ danh sách.</p>
+  <p class="scan-note assumption-note">Cần xác nhận với PO/BA liệu tài xế có được gửi kết quả kiểm tra xe để xét duyệt khi đã nhập đủ thông tin nhưng vẫn có hạng mục “Không đạt”.</p>
+</div>
+</div>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-t06">Khó xác định thông tin còn thiếu</a></p>
+</div>
+<div class="landing-solution"><h3 id="s07">3.7. Sticky Progress · Theo dõi mức độ hoàn thành</h3>
+<div class="single-image-layout">
+<figure><div class="shots">
+<img loading="lazy" src="./assets/progress-C0JDomdP.png" alt="Bộ đếm 19/25 ở thanh cố định cạnh nút gửi" />
+</div></figure>
+<div class="single-image-copy">
+  <p>Bộ đếm cố định cạnh nút gửi và phản ánh số hạng mục đã cung cấp đủ thông tin. Mục “Không đạt” vẫn được tính nếu đã đáp ứng yêu cầu dữ liệu.</p>
+  <p>Nhãn “Gửi kết quả kiểm tra xe” mô tả hành động gửi. Kết quả “Đạt” hoặc “Không đạt” vẫn được thể hiện ở từng hạng mục, giúp tài xế phân biệt tiến độ nhập liệu với kết quả kiểm tra.</p>
+</div>
+</div>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-t07">Tiến độ dễ bị nhầm với kết quả kiểm tra</a></p>
+</div>
+<div class="landing-solution"><h3 id="s08">3.8. State-driven Declaration &amp; Recovery · Tổ chức hành động phù hợp với trạng thái khai báo</h3>
+<p>Thay vì sử dụng cùng một nhóm hành động cho mọi trạng thái, giao diện ưu tiên những thao tác phù hợp với kết quả xét duyệt hiện tại.</p>
+<p>Giải pháp tập trung vào sáu quyết định thiết kế sau.</p>
+<h4>Contextual Actions · Làm rõ hành động tiếp theo</h4>
+<p>Mỗi trạng thái khai báo có nhóm hành động tương ứng.</p>
+<div class="matrix" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Trạng thái</th><th scope="col">Hành động trong prototype</th></tr></thead>
+    <tbody>
+      <tr><td>Chưa khai báo</td><td>Bắt đầu khai báo.</td></tr>
+      <tr><td>Đang chờ duyệt</td><td>Xem, chỉnh sửa hoặc hủy.</td></tr>
+      <tr><td>Không được duyệt</td><td>Điều chỉnh và gửi duyệt lại.</td></tr>
+      <tr><td>Đã duyệt</td><td>Xem kết quả, hủy có điều kiện.</td></tr>
+      <tr><td>Hết hiệu lực</td><td>Khai báo lại theo điều kiện nghiệp vụ.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Trạng thái và hành động được thể hiện nhất quán giữa màn hình Tổng quan, biểu mẫu và hộp thoại xác nhận.</p>
+<figure><div class="shots">
+<img loading="lazy" src="./assets/pending-1Nc4GyxE.png" alt="Menu Chỉnh sửa và Hủy khai báo cạnh trạng thái chờ duyệt" />
+<img loading="lazy" src="./assets/cancel-Cjrd_ZqM.png" alt="Hộp thoại cảnh báo hủy kết quả đã duyệt" />
+</div><figcaption>Menu chờ duyệt và cảnh báo mất hiệu lực khi hủy kết quả đã duyệt.</figcaption></figure>
+<p class="scan-note assumption-note">Quyền sửa, quyền hủy và cách xử lý dữ liệu sau hủy cần Vexere xác nhận.</p>
+
+<p class="finding-ref">Bằng chứng · <a href="#uxf-l01">Thông báo xét duyệt thiếu nhất quán</a>, <a href="#uxf-l05">Chưa phân biệt hiệu lực và trạng thái xét duyệt</a></p>
+<div class="resolve-decision">
+<h4 id="resolve-dont-reset">Resolve, Don't Reset · Ưu tiên khắc phục thay vì tạo mới</h4>
+<p>Một khai báo không được duyệt không đồng nghĩa với việc ca làm việc đã kết thúc.</p>
+<p>Thay vì cho phép tạo mới độc lập khi bản khai báo hiện tại vẫn cần được xử lý, giao diện ưu tiên điều chỉnh và gửi duyệt lại.</p>
+<p>Việc tạo mới được giới hạn theo ngữ cảnh làm việc và hiệu lực khai báo.</p>
+<p><strong>Trade-off:</strong> Hạn chế khả năng bắt đầu lại để ưu tiên khắc phục nội dung bị từ chối.</p>
+<div class="comparison">
+
+  <figure>
+    <div class="shots"><img loading="lazy" src="./assets/zero-DrEKxllX.png" alt="Prototype mở bản khai tại mục cần bổ sung, tiến độ 0/2" /></div>
+    <figcaption><strong>Prototype</strong> · Mở thẳng bản cần bổ sung. Đã xử lý 0/2 hạng mục cần điều chỉnh.</figcaption>
+  </figure>
+</div>
+<p class="scan-note assumption-note" id="resolve-assumption">Điều kiện mở lượt khai mới hoặc khai lại sau khi hủy hay hết hiệu lực cần PO/BA xác nhận.</p>
+</div>
+
+<p class="finding-ref">Bằng chứng · <a href="#uxf-l04">Chưa phân biệt rõ tạo mới và khắc phục khai báo</a></p>
+<h4 id="restricted-edit" class="subsection-divider">Restricted Edit · Tập trung vào nội dung cần bổ sung</h4>
+<p>Hiển thị lý do từ chối ngay tại hạng mục và chỉ cho phép chỉnh sửa những nội dung được yêu cầu bổ sung.</p>
+<p>Bộ đếm tiến độ giúp tài xế nhận biết số hạng mục đã xử lý và số hạng mục còn lại trước khi gửi duyệt lại.</p>
+<p>Các hạng mục không cần điều chỉnh được giữ ở trạng thái chỉ xem.</p>
+<p>Khi cần bổ sung ảnh, tài xế xem ảnh cũ qua liên kết “Xem ảnh đã gửi”, có số lượng khi hệ thống có dữ liệu. Ảnh mới xuất hiện ngay tại hạng mục. Chạm thumbnail để mở bảng thao tác ảnh.</p>
+<p><strong>Trade-off:</strong> Bảo toàn kết quả đã duyệt nhưng hạn chế khả năng sửa các mục ngoài yêu cầu bổ sung.</p>
+<figure><div class="shots">
+<img loading="lazy" src="./assets/one-lbPb4fQC.png" alt="Đã điều chỉnh 1/2 mục sau khi bổ sung ảnh lệnh vận chuyển" />
+<img loading="lazy" src="./assets/two-Bh2vnYKK.png" alt="2/2, cả hai mục đã đủ thông tin để gửi lại" />
+</div><figcaption>Từ 0/2 ở màn hình trên, bộ đếm tăng lên 1/2 rồi 2/2 khi từng mục được bổ sung hợp lệ.</figcaption></figure>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-l03">Chưa rõ nội dung cần điều chỉnh</a></p>
+<h4 id="approval-consistency" class="subsection-divider">Approval Consistency · Bảo toàn kết quả đã duyệt</h4>
+<div class="single-image-layout">
+<figure><div class="shots">
+<img loading="lazy" src="./assets/sent-DcNImLpQ.png" alt="Bản chờ duyệt sau khi gửi lại, mục đã sửa có tag cam và thumbnail hiển thị số lượng hai ảnh" />
+</div></figure>
+<div class="single-image-copy"><p>Gửi lại thành công giữ tài xế trong biểu mẫu. Mục vừa sửa hiện tag cam “Đang chờ duyệt”, kèm kết quả đã sửa và ảnh mới nhất nếu có. Mục đã duyệt giữ kết quả theo giả định xét duyệt từng hạng mục và ẩn tag.</p>
+<p>Nếu đã chụp ảnh thay thế, bản gửi lại chỉ gồm ảnh của lượt mới cho hạng mục đó. Thumbnail hiện số lượng từ hai ảnh. Trong chế độ chỉ xem, chạm thumbnail để mở ảnh đầu tiên và vuốt ngang để xem các ảnh tiếp theo.</p>
+<p><strong>Trade-off:</strong> Giảm phạm vi xét duyệt lại nhưng tăng độ phức tạp khi quản lý trạng thái từng hạng mục.</p></div>
+</div>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-l01">Thông báo xét duyệt thiếu nhất quán</a>, <a href="#uxf-l03">Chưa rõ nội dung cần điều chỉnh</a></p>
+<h4 id="conflict-resolution" class="subsection-divider">Data Integrity &amp; Conflict Resolution · Trạng thái đổi trong lúc sửa</h4>
+<div class="single-image-layout">
+<figure><div class="shots">
+<img loading="lazy" src="./assets/conflict-BZ5imti8.png" alt="Hộp thoại Trạng thái khai báo đã thay đổi, nút Tải lại trang" />
+</div></figure>
+<div class="single-image-copy"><p>Khi điều hành yêu cầu bổ sung trong lúc tài xế đang sửa, prototype khóa phiên sửa và yêu cầu tải lại để nhận trạng thái mới. Tài xế mất phần chỉnh sửa chưa gửi, còn kết quả mới được bảo toàn.</p>
+<p><strong>Trade-off:</strong> Chấp nhận mất nội dung chưa gửi để tránh xung đột với kết quả xét duyệt mới nhất.</p></div>
+</div>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-l01">Thông báo xét duyệt thiếu nhất quán</a></p>
+<h4 id="cancellation-recovery" class="subsection-divider">Thoát phiên chỉnh sửa và khai báo lại</h4>
+<div class="single-image-layout">
+  <figure><div class="shots"><img loading="lazy" src="./assets/exit-BcOcYEou.png" alt="Hộp thoại xác nhận với hai lựa chọn Tiếp tục khai báo và Thoát không lưu" /></div></figure>
+  <div class="single-image-copy">
+    <p>Khi thoát phiên sửa, bản đã gửi được giữ nguyên. Sau khi hủy thành công, tài xế có thể khai báo lại tại tab hiện tại. Nhiệm vụ còn lại giữ nguyên.</p>
+<p><strong>Trade-off:</strong> Giữ dữ liệu trong phiên, không lưu dài hạn khi chưa xác định được hiệu lực của thông tin giữa các ca làm việc.</p>
+  <p class="scan-note assumption-note">Cần xác nhận giá trị của dữ liệu khi đổi xe hoặc sang ca mới trước khi lưu qua nhiều phiên.</p>
+</div>
+</div>
+<p class="finding-ref">Bằng chứng · <a href="#uxf-l05">Chưa phân biệt hiệu lực và trạng thái xét duyệt</a></p>
+</div>
+</section>
+<section id="refine" class="landing-chapter">
+<h2>4. Định hướng thiết kế giao diện</h2>
+<h3 id="visual-direction">4.1. Visual Direction</h3>
+<p>Giao diện sáng, phân cấp rõ để tài xế dễ đọc và rà soát danh sách dài. Trạng thái dùng màu kết hợp với nhãn và biểu tượng.</p>
+<h3 id="foundation">4.2. Brand Foundation &amp; Design System</h3>
+<p>Tôi kết hợp nhận diện Vexere với Ant Design Mobile 5 và các thành phần giao diện dành cho nghiệp vụ khai báo.</p>
+<div class="palette-group">
+              <h4>Brand Colors</h4>
+              <dl class="colors">
+                <div style="--swatch: var(--brand-primary)">
+                  <dt>Primary Blue</dt>
+                  <dd><code>#006AD9</code></dd>
+                </div>
+                <div style="--swatch: var(--brand-accent)">
+                  <dt>Brand Accent</dt>
+                  <dd><code>#FFC800</code></dd>
+                </div>
+                <div style="--swatch: var(--brand-accent-secondary)">
+                  <dt>Secondary Brand Accent</dt>
+                  <dd><code>#FF8000</code></dd>
+                </div>
+              </dl>
+            </div>
+            <div class="palette-group">
+              <h4>Semantic Colors</h4>
+              <dl class="colors">
+                <div style="--swatch: var(--status-success)">
+                  <dt>Success</dt>
+                  <dd><code>#15803D</code></dd>
+                </div>
+                <div style="--swatch: var(--status-error)">
+                  <dt>Error</dt>
+                  <dd><code>#D92D20</code></dd>
+                </div>
+                <div style="--swatch: var(--status-warning)">
+                  <dt>Warning</dt>
+                  <dd><code>#FAAD14</code></dd>
+                </div>
+              </dl>
+            </div>
+            <div class="palette-group">
+              <h4>Neutral &amp; Surface Colors</h4>
+              <dl class="colors">
+                <div style="--swatch: var(--surface-subtle)">
+                  <dt>Background</dt>
+                  <dd><code>#F4F7FB</code></dd>
+                </div>
+                <div style="--swatch: var(--text-primary)">
+                  <dt>Primary Text</dt>
+                  <dd><code>#333333</code></dd>
+                </div>
+                <div style="--swatch: var(--text-secondary)">
+                  <dt>Secondary Text</dt>
+                  <dd><code>#666666</code></dd>
+                </div>
+              </dl>
+            </div>
+<h3 id="deliverables">4.3. Design Deliverables</h3>
+            <div class="design-deliverables">
+              <div class="design-deliverable">
+                <svg class="prototype-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="6" y="2" width="12" height="20" rx="3"/>
+                  <circle cx="12" cy="17" r="1.4" fill="currentColor" stroke="none"/>
+                </svg>
+                <h4>Interactive Prototype</h4>
+                <p>Thể hiện luồng tương tác, trạng thái và các tình huống nghiệp vụ mô phỏng.</p>
+                <div class="deliverable-footer">
+                  <a class="deliverable-link deliverable-link-primary" data-prototype target="_blank" rel="noopener">Trải nghiệm Prototype ↗</a>
+                </div>
+              </div>
+              <div class="design-deliverable mobile-deliverable">
+                <div class="mobile-deliverable-copy">
+                  <svg class="prototype-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3M7 12h10"/>
+                  </svg>
+                  <h4>Interactive Prototype trên điện thoại</h4>
+                  <p>Quét mã QR bằng camera điện thoại để trải nghiệm prototype.</p>
+                  <a class="deliverable-link deliverable-link-primary" href="https://ngajade.github.io/vexere-driver-prototype/prototype/" target="_blank" rel="noopener">Mở Prototype trên điện thoại ↗</a>
+                </div>
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZoAAAGaAQAAAAAefbjOAAADE0lEQVR4nO1cW26jQBDsBiR/guQD5Cj4ZnumvYE5ig8QCT4tgXrVjwGc/Cwy8muqPhLMUAojt7qrHxMW2oyu2M4hAikAUgCkAEgBkAIgBUB6JxIHKiIaKmJu0r0TTUw0pAdOT3m9jQBpB1Iril4v65HkPDDLuRYhGg6qPUtbl7fa0zaA9IM0hAMw92BmQa0aSKfewhfMg9yQNgGkNyW1l0p/HMSMIfzG67ze/wCke0jVzxtdQ0zt+crS9pOtstDwVnsqQNqBVIvIWS8sVri85IPeK8WihoiMu/ylTQDpWaTOMgmTEFS6lDTb4D8eNSZPNZ71etsA0v1RQ5YbXVPO1xNL9zXqqrzTngqQ7iCRZ5Wtu4JIMi1WJEdR/l598T0VIO1hEaVEKUIVhSx2oPc04XArsboFLOLzLULOXoAws1ADURXp336yAzMQ+IhcdARbAYLoqpmm6sdBReZwHInqb61iH0crTzz89QqQnuUjKMUFVw9i8SMKl1HAto/wEZlYhFixoV7bhpcn/JE+fYRFfDyJUgerTJrBVGS9GEgsuLyEjsgr+6xvCpcqNG9cBrLPnKJGbx9MRyiWPNTDSbgMRI1cSHyyWYj6ykkzaDcjdchFLpXOTKAbnpWPKMNRrGKFBZFVJEHUyCz7JK9LubKMCBGRxKLG8vCL76kAaYcKleiv4ShMVI5M9VRJ1/RE7d9jerT+rt5jTwVIO2WfjrmHMY/WpewTfY0cSJX/as+TFrAbb3uzNcJ16DZchg5k21zVo1+vAOmJvU/xsnWqWK8Sz1CbUJa5dcPbuVgdBYi5H6pY9UNffE8FSHv0NQLrXCPVMVM3HDoio1yDHOWoY3QV+xh2LaYoquiLm7Z48OsVID37TBefNM3oGo0Vg1YqbVnjh97DKb+8Ol3tohnmITvLOR3e5kDUyJzUfV3jBGjbTzgJnOOZLqp7YrUDq1qxHvrj9sIkHc/e4sX3VIC0Q9QQ0xHLqJTVI+IweLpCPSIHEi1fPK1GLG8mp5axS1jE55MY/5nMAVIApABIAZACIAVACoBEjn/b8prAvujgBwAAAABJRU5ErkJggg==" width="144" height="144" alt="Mã QR mở prototype trên điện thoại" />
+              </div>
+            </div>
+
+
+</section>
+<section id="reflect" class="landing-chapter">
+<h2>5. Tổng kết</h2>
+<h3 id="design-outcomes">5.1. Design Outcomes · Giá trị thiết kế</h3>
+<p>Giải pháp không chỉ hướng đến việc giảm thao tác khai báo mà còn tập trung vào độ chính xác của thông tin và khả năng xử lý các tình huống phát sinh trong quá trình thực hiện nhiệm vụ.</p>
+<p>Ba giá trị chính mà thiết kế hướng đến:</p>
+<ul>
+  <li><strong>Task Efficiency:</strong> Giảm thao tác lặp, làm rõ nhiệm vụ và hỗ trợ tài xế hoàn thành khai báo.</li>
+  <li><strong>Error Prevention:</strong> Hạn chế thiếu minh chứng, xác nhận ngoài ý muốn và nhầm lẫn giữa tiến độ với kết quả kiểm tra.</li>
+  <li><strong>Declaration Recovery:</strong> Giúp tài xế nhận biết trạng thái, xử lý phản hồi và khắc phục khai báo, đồng thời bảo toàn kết quả đã được xét duyệt.</li>
+</ul>
+<h3 id="business-questions">5.2. Business Assumptions &amp; Open Questions</h3>
+<p>Một số quyết định thiết kế được xây dựng dựa trên các giả định nghiệp vụ chưa được xác nhận. Những giả định này cần được kiểm chứng với PO/BA trước khi triển khai thực tế.</p>
+<div class="matrix" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Business Assumption</th><th scope="col">Nội dung cần xác nhận</th><th scope="col">Related Solution</th></tr></thead>
+    <tbody>
+      <tr><td>GPLX có thể được tái sử dụng có điều kiện.</td><td>Điều kiện tái sử dụng, hiệu lực và trường hợp VNeID.</td><td><a href="#s02">Smart Reuse</a></td></tr>
+      <tr><td>Giữ phạm vi xác nhận hàng loạt hiện tại.</td><td>Quy tắc ghi đè, ngoại lệ an toàn và điều kiện áp dụng Đạt tất cả.</td><td><a href="#s05">Contextual Bulk Action</a></td></tr>
+      <tr><td>Hỗ trợ xét duyệt theo từng hạng mục.</td><td>Cấp độ xét duyệt, lý do từ chối và phạm vi được chỉnh sửa.</td><td><a href="#restricted-edit">Restricted Edit</a></td></tr>
+      <tr><td>Kết quả đã duyệt được giữ nguyên nếu nội dung không thay đổi.</td><td>Phạm vi xét duyệt lại sau khi gửi bổ sung.</td><td><a href="#approval-consistency">Approval Consistency</a></td></tr>
+      <tr><td>Có thể xác định ngữ cảnh làm việc và hiệu lực khai báo.</td><td>Điều kiện tạo mới, ca làm việc và các trường hợp hết hiệu lực.</td><td><a href="#resolve-dont-reset">Resolve, Don&#x27;t Reset</a></td></tr>
+      <tr><td>Quyền hủy phụ thuộc vào trạng thái và điều kiện nghiệp vụ.</td><td>Khi nào được hủy, đặc biệt với khai báo đã duyệt?</td><td><a href="#cancellation-recovery">Cancellation &amp; Recovery</a></td></tr>
+      <tr><td>Hai nhiệm vụ có thể được xử lý độc lập.</td><td>Hủy hoặc thay đổi một nhiệm vụ có ảnh hưởng đến nhiệm vụ còn lại không?</td><td><a href="#s08">State-driven Declaration</a></td></tr>
+      <tr><td>Hệ thống có thể phát hiện thay đổi trạng thái trong phiên chỉnh sửa.</td><td>Cơ chế đồng bộ và xử lý xung đột dữ liệu.</td><td><a href="#conflict-resolution">Conflict Resolution</a></td></tr>
+    </tbody>
+  </table>
+</div>
+<h4>Các câu hỏi nghiệp vụ cần làm rõ thêm</h4>
+<ul>
+  <li>Khai báo có hạng mục Không đạt có được gửi và xét duyệt không?</li>
+  <li>Điều kiện nào quyết định quyền xuất bến?</li>
+  <li>Yêu cầu về số lượng, chất lượng và nội dung minh chứng là gì?</li>
+  <li>Dữ liệu được bảo toàn như thế nào khi mất kết nối hoặc gửi khai báo thất bại?</li>
+</ul>
+<p>Các giả định trên là cơ sở để khám phá và minh họa giải pháp, không phải quy tắc nghiệp vụ đã được xác nhận của Vexere.</p>
+<h3 id="ai-disclosure">5.3. AI Disclosure · Vai trò của AI trong quá trình thiết kế</h3>
+<p>Trong quá trình thiết kế, tôi sử dụng AI như một công cụ hỗ trợ phân tích, phản biện và triển khai thiết kế, giúp mở rộng khả năng khám phá phương án và tối ưu thời gian thực hiện.</p>
+<h4>Phạm vi hỗ trợ của AI</h4>
+<div class="matrix" tabindex="0">
+  <table>
+    <thead><tr><th scope="col">Giai đoạn</th><th scope="col">Vai trò hỗ trợ</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Brief Analysis</th><td>Phân tích yêu cầu, xác định phạm vi và lập kế hoạch thực hiện.</td></tr>
+      <tr><th scope="row">UX Research &amp; Audit</th><td>Tổng hợp quan sát, phân tích vấn đề và hệ thống hóa UX Findings.</td></tr>
+      <tr><th scope="row">Product Thinking</th><td>Phản biện giả định, phân tích nghiệp vụ, xác định ngoại lệ và rủi ro.</td></tr>
+      <tr><th scope="row">Solution Exploration</th><td>Khám phá phương án, so sánh ưu nhược điểm và phân tích Trade-off.</td></tr>
+      <tr><th scope="row">Interaction Design</th><td>Hỗ trợ xây dựng user flow, trạng thái và logic tương tác.</td></tr>
+      <tr><th scope="row">Prototyping</th><td>Hỗ trợ triển khai interactive prototype bằng code và mô phỏng các tình huống nghiệp vụ.</td></tr>
+      <tr><th scope="row">Design Communication</th><td>Tổ chức nội dung, biên tập và triển khai Present.</td></tr>
+    </tbody>
+  </table>
+</div>
+<h4>Công cụ sử dụng</h4>
+<p><strong>ChatGPT</strong></p>
+<p>Hỗ trợ phân tích bài toán, phản biện quyết định thiết kế, khám phá phương án và xây dựng nội dung trình bày.</p>
+<p><strong>Codex</strong></p>
+<p>Hỗ trợ triển khai interactive prototype, điều chỉnh giao diện, logic tương tác và xây dựng website trình bày bài làm.</p>
+<h4>Vai trò và trách nhiệm của Designer</h4>
+<p>Tôi trực tiếp khảo sát trải nghiệm hiện tại, xác định vấn đề ưu tiên, lựa chọn phương án, định hướng UI/UX và đưa ra các quyết định thiết kế cuối cùng.</p>
+<p>Các đề xuất của AI được xem xét, điều chỉnh hoặc loại bỏ dựa trên bằng chứng khảo sát, yêu cầu nghiệp vụ và mục tiêu thiết kế.</p>
+<p>AI hỗ trợ quá trình thực hiện nhưng không thay thế cho nghiên cứu người dùng thực tế, việc xác nhận Business Rules hay trách nhiệm của Designer đối với chất lượng giải pháp.</p>
+<h4 class="subsection-divider">Giảm thao tác không có nghĩa là giảm kiểm soát.</h4>
+<p>Mục tiêu của thiết kế là giúp tài xế thực hiện khai báo dễ dàng hơn, cung cấp thông tin đầy đủ hơn và biết cách xử lý khi có vấn đề phát sinh, đồng thời duy trì các yêu cầu về an toàn và nghiệp vụ.</p>
+</section>
+          <footer><a href="#top">Về đầu bài ↑</a></footer>
+        </article>
+      </div>
+    </main>
+    <dialog aria-label="Xem ảnh gốc">
+      <button aria-label="Đóng ảnh">×</button><img alt="" />
+    </dialog>
+    <script>
+      let evidenceReturn
+      document.querySelector('article').addEventListener('click', (event) => {
+        const link = event.target.closest('a[href^="#uxf-"]')
+        if (!link || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+        const heading = document.getElementById(link.hash.slice(1))
+        if (!heading) return
+        evidenceReturn?.remove()
+        const origin = { url: location.href, top: window.scrollY }
+        const back = document.createElement('button')
+        back.type = 'button'
+        back.className = 'evidence-return'
+        back.textContent = '↓ Quay lại chỗ đang đọc'
+        back.setAttribute('aria-label', 'Quay lại chỗ đang đọc')
+        back.title = 'Quay lại chỗ đang đọc'
+        back.onclick = () => {
+          history.replaceState(history.state, '', origin.url)
+          back.remove()
+          link.focus({ preventScroll: true })
+          window.scrollTo({ top: origin.top, behavior: 'instant' })
+        }
+        document.body.append(back)
+        evidenceReturn = back
+      })
+    </script>
+  </body>
+</html>
